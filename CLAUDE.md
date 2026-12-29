@@ -14,3 +14,6 @@ Repo para guardar clases de mentores y desarrollar criterio en la venta de ebook
 
 ## Estructura
 - `mentores/<nombre>/`: transcripción y resumen de cada clase.
+- `notas/`: observaciones propias del usuario, indicando si un mentor las respalda.
+
+Antes de responder sobre ebooks, leer los `criterio.md` de `mentores/`.
