@@ -1,0 +1,27 @@
+# Palabras para buscar en Podio
+
+Una palabra por búsqueda. Las marcadas con * salen del vivo de Matías; el resto son ideas para probar.
+
+## Argentina
+| Nicho | Palabras |
+|---|---|
+| General | impultienda.ar* (hecha el 29/12/2026), quiz* |
+| Salud | menopausia, dolor de rodilla, dormir mejor, ansiedad, insulina, hígado graso |
+| Relaciones | hilo rojo*, alma gemela*, recuperar a tu ex, dependencia emocional |
+| Espiritualidad | tarot, carta astral, oración, péndulo |
+| Ingresos extra | ingresos extra*, trabajar desde casa, carpintería*, vender por redes |
+| Manualidades | manualidades*, crochet, costura, moldes |
+| Capacitaciones | guía digital, paso a paso, plantillas, planilla excel, material para docentes* |
+
+## Brasil
+| Nicho | Palabras |
+|---|---|
+| Salud | menopausa, dor no joelho, ansiedade |
+| Relaciones | alma gêmea, reconquistar |
+| Espiritualidad | tarô, mapa astral, oração |
+| Ingresos extra | renda extra, trabalhar em casa |
+| Capacitaciones | apostila, passo a passo, planilhas |
+
+## Bajar de peso: evitar el nicho general
+- A Martín le dijeron que está excesivamente saturado. Matías coincide: "está quemado" [1:27:22], y una empresa domina el quiz de Tai Chi [1:16:17].
+- Solo mirarlo con un subnicho claro: tipo de persona (poco tiempo, emprendedores, posparto, más de 50) o mecanismo nuevo. Calistenia militar ya está muy explotada.

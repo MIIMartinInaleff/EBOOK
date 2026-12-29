@@ -9,6 +9,7 @@
 | Mejores nichos | `mentores/sin-identificar/historia-nichos-y-testeo.md` |
 | Ofertas en observación | `investigacion/seguimiento.md` |
 | Ofertas elegidas para testear y resultados | `investigacion/posibles-testeos.md` |
+| Palabras para buscar, por nicho y país | `investigacion/palabras-clave.md` |
 | Datos crudos de Podio (buscar con grep) | `investigacion/podio/*.csv` |
 | Notas propias de testeo y escalado | `notas/testeo-y-escalado.md` |
 | Procesar una exportación de Podio | `python3 herramientas/podio.py <archivo.json> <pais>` |
