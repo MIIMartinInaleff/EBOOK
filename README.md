@@ -7,7 +7,8 @@
 | Criterio de Matías: producto, embudo, testeo, números, escalado | `mentores/matias-etchevers/2026-12-28-negocio-de-los-ebooks/criterio.md` |
 | Cita textual del vivo (largo: buscar con grep, no leer entero) | misma carpeta, `transcripcion.md` |
 | Mejores nichos | `mentores/sin-identificar/historia-nichos-y-testeo.md` |
-| Ofertas candidatas y en observación | `investigacion/seguimiento.md` |
+| Ofertas en observación | `investigacion/seguimiento.md` |
+| Ofertas elegidas para testear y resultados | `investigacion/posibles-testeos.md` |
 | Datos crudos de Podio (buscar con grep) | `investigacion/podio/*.csv` |
 | Notas propias de testeo y escalado | `notas/testeo-y-escalado.md` |
 | Procesar una exportación de Podio | `python3 herramientas/podio.py <archivo.json> <pais>` |
@@ -17,7 +18,7 @@
 - **Se descarta:** marca personal, venta por WhatsApp, nicho dominado por una empresa, pocos anuncios con impresiones reales.
 - **Pepita de oro:** 7 a 14 días, escaló rápido y no salió de su país.
 - **Destino:** menos de 3 competidores fuertes en ese idioma. Si hay 3 o más, otro ángulo, subnicho o idioma.
-- **Testeo:** USD 50, CBO 1-1-10. Sin ventas en 24 horas, se apaga.
+- **Testeo:** USD 50, CBO 1-1-10 (Martín usa USD 35, CBO 1-1-6). Sin ventas en 24 horas, se apaga.
 - **Escala:** +30% hasta dos veces por día, y sumar idiomas.
 
 ## Métricas de Podio

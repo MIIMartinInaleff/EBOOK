@@ -1,0 +1,19 @@
+# Posibles testeos
+
+Ofertas elegidas para testear. Las que todavía se están mirando van en `seguimiento.md`.
+
+**Plan de Martín:** juntar candidatas unos días y después testear mínimo 4 por semana, con USD 35 y 6 anuncios cada una (CBO 1-1-6; quizás 9 anuncios). Son USD 140 por semana si cada una corre un solo día.
+
+| Oferta | Nicho | País o idioma | Competidores fuertes | Ángulo propio | Estado |
+|---|---|---|---|---|---|
+| Abuela Zaira (mazoabuelagitana) | Espiritualidad | Por definir (no Argentina como destino final) | Por revisar | Por definir | Elegida, sin lanzar |
+
+## Antes de lanzar
+- [ ] Menos de 3 competidores fuertes en ese idioma, o un ángulo distinto
+- [ ] Total de anuncios confirmado en la página del anunciante
+- [ ] Landing, checkout y upsells listos
+- [ ] Un píxel, una fanpage y una tienda para la oferta
+
+## Resultados
+| Fecha | Oferta | País o idioma | Gasto | Ventas | ROAS | Decisión |
+|---|---|---|---|---|---|---|
