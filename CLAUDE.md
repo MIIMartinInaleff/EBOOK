@@ -12,8 +12,10 @@ Repo para guardar clases de mentores y desarrollar criterio en la venta de ebook
 - `SegundoCerebro` (carpeta en la PC del usuario) es material de otra persona con experiencia. Es de SOLO LECTURA: no modificar, reorganizar ni agregarle nada.
 - Todo lo nuevo (transcripciones, resúmenes, notas propias) va en este repo.
 
-## Estructura
-- `mentores/<nombre>/`: transcripción y resumen de cada clase.
-- `notas/`: observaciones propias del usuario, indicando si un mentor las respalda.
+## Dónde está cada cosa
+Empezar por `README.md`: tiene el índice y el filtro rápido. Abrir solo el archivo necesario y no leer transcripciones enteras.
 
-Antes de responder sobre ebooks, leer los `criterio.md` de `mentores/`.
+- Exportaciones de Podio: procesarlas con `herramientas/podio.py` y actualizar `investigacion/seguimiento.md`.
+- Clases nuevas: `mentores/<nombre>/<fecha-tema>/` con `criterio.md` y `transcripcion.md`.
+- `notas/`: observaciones propias del usuario, indicando si un mentor las respalda.
+- Al agregar un archivo, sumarlo al índice de `README.md`.
