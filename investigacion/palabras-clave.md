@@ -25,3 +25,9 @@ Una palabra por búsqueda. Las marcadas con * salen del vivo de Matías; el rest
 ## Bajar de peso: evitar el nicho general
 - A Martín le dijeron que está excesivamente saturado. Matías coincide: "está quemado" [1:27:22], y una empresa domina el quiz de Tai Chi [1:16:17].
 - Solo mirarlo con un subnicho claro: tipo de persona (poco tiempo, emprendedores, posparto, más de 50) o mecanismo nuevo. Calistenia militar ya está muy explotada.
+
+## Qué rindió cada búsqueda
+| Fecha | Palabra | País | Resultado |
+|---|---|---|---|
+| 29/12/2026 | impultienda | Argentina | Muy buena: 204 ofertas, casi todas ebooks. 1 verde, 1 amarilla |
+| 30/12/2026 | ebook | Varios países (parece sin filtro de país) | Mala: 152 ofertas, ninguna candidata. Empresas que regalan ebooks (Splunk, Snowflake), Amazon Kindle y productos físicos. No repetir |
