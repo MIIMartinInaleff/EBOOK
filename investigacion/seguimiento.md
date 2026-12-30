@@ -11,8 +11,9 @@ Total = anuncios que cargó Podio. Confirmar siempre en la página del anunciant
 | Sinais da Alma (inlead.digital/encontro-de-almas) | Brasil | México (hueco sin revisar) | Relaciones | 30/12/2026 | 9 | 6 | 9 | Observación | Muy joven, todo nuevo |
 
 ## Señales repetidas
-- **Carta canalizada:** aparece en Argentina (13 anuncios) y en Brasil (2 vendedores, 3 y 1 anuncios).
+- **Carta canalizada:** aparece en Argentina (13 anuncios) y en Brasil (3 vendedores: 7, 3 y 1 anuncios; el de 7 lleva 236 días).
 - **Retrato o encuentro del alma gemela:** en Brasil, retrato-amor (9 anuncios, 26 días), encontro-de-almas y celestetarot. Matías mostró una de este tipo en Argentina.
+- **Brochetas para vender (espetinho):** 3 vendedores en Brasil (2, 2 y 1 anuncios; 215, 209 y 83 días). Duran mucho, pero no escalan.
 
 ## Descartadas
 - Fernanda Beppler (Brasil, 66 anuncios en 3 landings, 9 días, 0 nuevos): parece marca personal.
