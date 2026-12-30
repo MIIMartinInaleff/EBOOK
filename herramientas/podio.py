@@ -37,6 +37,16 @@ def main(origen, pais):
     for o in ofertas:
         if o["dias"] <= 14 and o["nuevos_7_dias"] >= 4:
             linea(o)
+    print("\nPOR ANUNCIANTE (suma sus landings; 15 o más anuncios)")
+    grupos = {}
+    for o in ofertas:
+        for pagina in set(o["paginas"]):
+            grupos.setdefault(pagina, []).append(o)
+    for pagina, os_ in sorted(grupos.items(), key=lambda g: -sum(o["anuncios"] for o in g[1])):
+        total = sum(o["anuncios"] for o in os_)
+        if total >= 15:
+            nuevos = sum(o["nuevos_7_dias"] for o in os_)
+            print(f"{total:>4} anuncios {max(o['dias'] for o in os_):>3} días {nuevos:>3} nuevos  {pagina} ({len(os_)} landings)")
     if previos:
         with previos[-1].open(encoding="utf-8") as f:
             antes = {r["oferta"]: int(r["anuncios"]) for r in csv.DictReader(f)}

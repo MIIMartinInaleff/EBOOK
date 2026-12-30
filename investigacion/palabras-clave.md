@@ -31,3 +31,4 @@ Una palabra por búsqueda. Las marcadas con * salen del vivo de Matías; el rest
 |---|---|---|---|
 | 29/12/2026 | impultienda | Argentina | Muy buena: 204 ofertas, casi todas ebooks. 1 verde, 1 amarilla |
 | 30/12/2026 | ebook | Todos (sin filtro, a propósito) | Mala: 152 ofertas, ninguna candidata. Empresas que regalan ebooks (Splunk, Snowflake), Amazon Kindle y productos físicos. No repetir |
+| 30/12/2026 | tarô | Brasil | Buena: mucho digital de espiritualidad. Estrela Guia a observación |
