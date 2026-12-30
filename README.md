@@ -12,6 +12,7 @@
 | Palabras para buscar, por nicho y país | `investigacion/palabras-clave.md` |
 | Datos crudos de Podio (buscar con grep) | `investigacion/podio/*.csv` |
 | Notas propias de testeo y escalado | `notas/testeo-y-escalado.md` |
+| Decisión a las 24 h, CPA, front/upsells e ideas de backend | `notas/metricas-y-backend.md` |
 | Procesar una exportación de Podio | `python3 herramientas/podio.py <archivo.json> <pais>` |
 
 ## Filtro rápido (Matías Etchevers)
