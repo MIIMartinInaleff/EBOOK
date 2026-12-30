@@ -19,6 +19,9 @@ Tiempos: vivo de Matías del 28/12/2026, ver `mentores/matias-etchevers/`. Lo ma
 | Clics sin agregados al carrito | Landing u oferta |
 | Agregados sin compra | Checkout, precio o medios de pago |
 
+## Píxel
+- **Regla de Martín:** cada producto nuevo lleva un píxel nuevo. Lo respalda Matías: una oferta = un píxel, una fanpage y una tienda [1:42:44].
+
 ## CPA
 - Matías no da un CPA esperado para testeos. Escalado: cerca de USD 20 con front de 20 [0:35:25]; en su winner, 16 con ticket de 40 [0:09:55].
 - Comparar siempre el CPA con el ticket promedio: front + upsells + backend (Claude).
