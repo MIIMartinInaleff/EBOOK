@@ -11,6 +11,7 @@ Total = anuncios que cargó Podio. Confirmar siempre en la página del anunciant
 ## Decisiones de mercado
 - Argentina se usa para entrenar el ojo y encontrar ofertas. No es el destino final, pero sirve para el primer testeo y aprender el proceso.
 - Destino: global. México y España en la mira para español; para ofertas ya vistas, idiomas menos trabajados (Francia, Italia, Checoslovaquia, según Matías).
+- Método de Martín: buscar ofertas en cualquier país, investigar cómo se trabaja en México y traerlas. Coincide con Matías (hueco de mercado, [1:12:48]) si antes se cuentan los competidores en español.
 
 ## Pendiente
 - Repetir Podio con otras palabras (quiz, ingresos extra, por nicho) y otros países (Brasil, México, Francia, Italia).
