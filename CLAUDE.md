@@ -14,7 +14,7 @@ Repo para guardar clases de mentores y desarrollar criterio en la venta de ebook
 - Todo lo nuevo (transcripciones, resúmenes, notas propias) va en este repo.
 
 ## Dónde está cada cosa
-Empezar por `README.md`: tiene el índice y el filtro rápido. Abrir solo el archivo necesario y no leer transcripciones enteras.
+Empezar por `ESTADO.md` (en qué quedamos) y `README.md`: tiene el índice y el filtro rápido. Abrir solo el archivo necesario y no leer transcripciones enteras.
 
 - Exportaciones de Podio: procesarlas con `herramientas/podio.py` y actualizar `investigacion/seguimiento.md`.
 - Anotar siempre el mercado (país filtrado) de cada investigación y de cada oferta. Si el usuario no lo dice, preguntarlo.

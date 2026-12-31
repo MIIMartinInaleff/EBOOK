@@ -4,6 +4,7 @@
 
 | Necesito... | Archivo |
 |---|---|
+| **En qué quedamos y próximos pasos** | `ESTADO.md` |
 | Criterio de Matías: producto, embudo, testeo, números, escalado | `mentores/matias-etchevers/criterio.md` |
 | Criterio de Santiago Bilbao | `mentores/santiago-bilbao/criterio.md` |
 | Códigos HTML de funnels (TSL, quiz, OTO, downsell) y sus textos | `plantillas/README.md` |
