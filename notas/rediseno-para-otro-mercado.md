@@ -25,3 +25,13 @@ Fuente: segundo cerebro de Bilbao, solo lectura, consultado el 31/12/2026. Leer 
 - Material propio o de socios. De otros vendedores se toma la estructura, no sus imágenes ni videos (Matías: modela, no descarga anuncios ajenos).
 - Reseñas reales: se traducen, sin inventar nombres ni resultados.
 - Claves de API: nunca en el repo ni en el chat.
+
+## Precios buscados en la web (31/12/2026, sin contar reintentos)
+| Opción | Precio | 30 s | 5 min |
+|---|---|---|---|
+| HeyGen Avatar III, foto (API directa) | USD 0,99/min | 0,50 | 4,95 |
+| HeyGen Avatar IV, foto (API directa) | USD 2,31/min | 1,16 | 11,55 |
+| Veo 3.1 Fast en Kie | USD 0,30 cada 8 s | 1,20 | 11,40 |
+| Kling AI Avatar en Kie | desde USD 0,0505/s | 1,52 | 15,15 |
+
+- No se encontró HeyGen en Kie. Fuentes de HeyGen: blogs de terceros (lifeinside.io, sume.com, endless.app). Kie: kie.ai/pricing y kie.ai/v3-api-pricing. Confirmar en el panel antes de pagar.
