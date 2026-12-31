@@ -6,7 +6,7 @@
 |---|---|
 | Criterio de Matías: producto, embudo, testeo, números, escalado | `mentores/matias-etchevers/criterio.md` |
 | Criterio de Santiago Bilbao | `mentores/santiago-bilbao/criterio.md` |
-| Textos para upsells (OTO) y downsells, estructura de Bilbao | `plantillas/textos-oto-y-downsell.txt` |
+| Códigos HTML de funnels (TSL, quiz, OTO, downsell) y sus textos | `plantillas/README.md` |
 | Cita textual del vivo (largo: buscar con grep, no leer entero) | `mentores/matias-etchevers/2026-12-28-negocio-de-los-ebooks/transcripcion.md` |
 | Mejores nichos | `mentores/sin-identificar/historia-nichos-y-testeo.md` |
 | Ofertas en observación | `investigacion/seguimiento.md` |

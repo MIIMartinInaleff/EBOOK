@@ -39,7 +39,7 @@ Mentor de Matías Etchevers (según Martín). Fuente: notas y captura de su curs
 - Contado por Martín: van de menor a mayor. Cuanto más complejo, más difícil de copiar, más escalable y más sostenible a largo plazo. Quiz + VSL le gana a WhatsApp.
 - Contado por Martín: al buscar, priorizar ofertas con quiz + VSL; también sirven quiz o VSL.
 - Contado por Martín: se modela el mismo tipo de funnel que usa la oferta winner (si es TSL, TSL), llevado a otro mercado.
-- Textos de OTO 1 a 4 y downsell 1 a 4: `plantillas/textos-oto-y-downsell.txt` (documento pasado por Martín; trae textos, no HTML).
+- Textos de OTO 1 a 4 y downsell 1 a 4: `plantillas/textos-oto-y-downsell.txt` (códigos HTML en la misma carpeta, ver `plantillas/README.md`).
 
 ## Falta
 - Reglas 1 y 5, y cómo sigue "1 o 2 ofertas al...".
