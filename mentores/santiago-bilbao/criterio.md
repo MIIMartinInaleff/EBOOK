@@ -18,6 +18,7 @@ Mentor de Matías Etchevers (según Martín). Fuente: notas y captura de su curs
 - Latam tier 1: Argentina, Chile, Colombia, Perú, México, Uruguay, EE.UU. (hispanos), España.
 - Europa: Francia, Italia, Alemania.
 - Busca países con buena densidad poblacional (contado por Martín, no está en la captura).
+- Brasil: no está en la captura, pero Bilbao lo nombra (contado por Martín; falta el contexto).
 
 ### Cómo se usa (contado por Martín, 31/12/2026)
 - Buscar ofertas en inglés tier 1 o en Latam tier 1.
@@ -33,5 +34,5 @@ Mentor de Matías Etchevers (según Martín). Fuente: notas y captura de su curs
 | Vara | +45/50 anuncios, +1/2 semanas | +50 anuncios, +10 días |
 | Marca personal | No modelar | La descarta |
 | Fácil de copiar | No modelar | Con 3 o más competidores fuertes, otro ángulo, subnicho o idioma |
-| Dónde buscar | Inglés tier 1 y Latam tier 1 | Argentina y Brasil (combo nº1), Francia, Italia, Checoslovaquia, EE.UU. |
+| Dónde buscar | Inglés tier 1 y Latam tier 1; también nombra Brasil | Argentina y Brasil (combo nº1), Francia, Italia, Checoslovaquia, EE.UU. |
 | Competencia en destino | Que no la estén modelando | Menos de 3 competidores fuertes |
