@@ -15,6 +15,12 @@ Fuente: Martín, 31/12/2026. Dice que Santiago Bilbao arma las landings de forma
 - Voz: ElevenLabs, tiene plan pago. Idea de Martín: clip de Veo 3 + voz de ElevenLabs + sincronizar labios en Kie.
 - Alternativa sugerida por Claude, sin probar: que Veo diga el guion y pasar ese audio por el cambiador de voz de ElevenLabs. Mantiene los tiempos, así que quizá no haga falta sincronizar.
 
+## Carpeta de cada oferta en la compu de Martín
+- Principal: `C:\Users\User\Desktop\Mis Ofertas`. Una carpeta nueva por oferta: `<producto>-<pais>`.
+- Adentro: `1-landing` (HTML), `2-imagenes`, `3-ebook`, `4-anuncios` (textos, fotos y prompts para Flow), `5-videos` (clips que pone Martín) y `LEEME.txt` (qué va en cada lado y qué falta).
+- Si la compu está apagada, armar todo en la nube y copiarlo cuando vuelva. Avisar qué quedó sin copiar.
+- No usar `SegundoCerebro` ni `C:\Users\User\Ofertas` (herramientas de búsqueda de ofertas).
+
 ## Tiendas de socios
 - Martín tiene socios que venden ebooks y están escalando. Los conoció en la mentoría de Matías Etchevers.
 - Le pasan sus tiendas para que las remodele y las escale en otros países.
