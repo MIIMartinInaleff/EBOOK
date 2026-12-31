@@ -15,6 +15,7 @@
 | Datos crudos de Podio (buscar con grep) | `investigacion/podio/*.csv` |
 | Notas propias de testeo y escalado | `notas/testeo-y-escalado.md` |
 | Cómo armamos las landings y las tiendas de socios | `notas/flujo-landings-y-socios.md` |
+| Rediseñar una oferta para otro país: landing, imágenes con IA, VSL y costos | `notas/rediseno-para-otro-mercado.md` |
 | Pasarela de pago según el país y pendientes del checkout | `notas/pasarelas-por-pais.md` |
 | Decisión a las 24 h, CPA, front/upsells e ideas de backend | `notas/metricas-y-backend.md` |
 | Procesar una exportación de Podio | `python3 herramientas/podio.py <archivo.json> <pais>` |
