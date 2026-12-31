@@ -9,6 +9,11 @@ Fuente: Martín, 31/12/2026. Dice que Santiago Bilbao arma las landings de forma
 4. Claude pone esos links en el HTML.
 5. Martín pega el HTML en Impultienda. Se revisa en el celular y se hace una compra de prueba.
 
+## Imágenes y videos (cómo venía trabajando Martín en otros chats)
+- Imágenes: GPT-4o Image por Kie, no directo en OpenAI. Nano Banana solo si Martín la pide.
+- Sugerencia de Claude, sin decidir: GPT Image 2, más nuevo y el que usa el segundo cerebro.
+- Videos: Veo 3. **Los clips los hace Martín** en su cuenta de Flow; Claude le pasa la foto y el prompt de cada uno.
+
 ## Tiendas de socios
 - Martín tiene socios que venden ebooks y están escalando. Los conoció en la mentoría de Matías Etchevers.
 - Le pasan sus tiendas para que las remodele y las escale en otros países.
