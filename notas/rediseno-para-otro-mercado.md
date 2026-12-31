@@ -15,7 +15,7 @@ Fuente: segundo cerebro de Bilbao, solo lectura, consultado el 31/12/2026. Leer 
 | Motor | Para qué | Costo |
 |---|---|---|
 | HeyGen Avatar III | VSL largos: misma cara y voz de punta a punta | No publica precio por minuto: medir con prueba corta. Avatar IV cuesta mucho más y sale por defecto si no se elige III |
-| Veo 3.1 Fast (ApiMart) | Anuncios cortos y novelas, tomas de 8 s | Aprox. USD 0,13 por toma; novela de 3:30, USD 8 a 10 con reintentos |
+| Veo 3.1 Fast (ApiMart) | Anuncios cortos y novelas, tomas de 8 s | El segundo cerebro dice USD 0,13 por toma; **desactualizado**: la web de ApiMart hoy muestra cerca de USD 0,60 |
 | Omni (ApiMart) | Anuncios cortos con avatar | Aprox. USD 0,036 por segundo |
 | wan2.7-r2v | Avatar con voz de referencia | Aprox. USD 0,06 por segundo |
 
@@ -35,3 +35,12 @@ Fuente: segundo cerebro de Bilbao, solo lectura, consultado el 31/12/2026. Leer 
 | Kling AI Avatar en Kie | desde USD 0,0505/s | 1,52 | 15,15 |
 
 - No se encontró HeyGen en Kie. Fuentes de HeyGen: blogs de terceros (lifeinside.io, sume.com, endless.app). Kie: kie.ai/pricing y kie.ai/v3-api-pricing. Confirmar en el panel antes de pagar.
+
+### Kie contra ApiMart
+| | Kie | ApiMart |
+|---|---|---|
+| Veo 3.1 Fast, 8 s | USD 0,30 | cerca de USD 0,60 |
+| Omni, por segundo, 720p | USD 0,045 | USD 0,036 (segundo cerebro, sin confirmar) |
+| GPT Image 2, por imagen | USD 0,03 | USD 0,0085 |
+
+Fuentes: kie.ai/v3-api-pricing, kie.ai/gemini-omni, kie.ai/gpt-image-2, apimart.ai. Sugerencia: arrancar solo con Kie.
