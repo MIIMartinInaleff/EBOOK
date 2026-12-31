@@ -13,6 +13,8 @@ Actualizado: 01/01/2027 (UTC). Leer al empezar un chat nuevo y actualizar al cer
 - Ver saldo de Kie sin gastar: GET `https://api.kie.ai/api/v1/chat/credit` con `Authorization: Bearer`.
 - ApiMart: base `https://api.apimart.ai/v1`, mismo tipo de autorización.
 - Segundo cerebro: carpeta `SegundoCerebro` en su PC, solo lectura. Si se corta, pedir la carpeta de nuevo.
+- Biblioteca de Anuncios: el conector de Meta (`ads_library_search`) funciona desde la nube, con la compu apagada (probado el 01/01/2027, Brasil). No devuelve el link de la landing y las landings están bloqueadas por la red.
+- Búsqueda nocturna: Martín la quiere; falta programarla con su ok.
 - Impultienda: falta conectarla.
 
 ## Próximos pasos
