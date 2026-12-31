@@ -29,6 +29,11 @@ Mentor de Matías Etchevers (según Martín). Fuente: notas y captura de su curs
 - "Una vez validada en un mercado, puedes expandirte a demás mercados" (captura, 31/12/2026).
 - Mercados más y menos sofisticados: encontrar ofertas en los más sofisticados (Brasil) y traerlas a los menos sofisticados (Argentina). Lo hace mucha gente (contado por Martín; la captura solo nombra el tema).
 
+## Funnel hacking de ofertas winners
+- Captura (31/12/2026): Ads Library + Claude, swipes, Claude. Antes, definir dónde hacerlo y en qué vertical.
+- Contado por Martín: le pide a Claude palabras específicas para encontrar ofertas low ticket que modelar.
+- Contado por Martín: no buscar en todos los países y todos los anuncios con palabras simples como "ebook"; salen las ofertas que ve todo el mundo.
+
 ## Falta
 - Reglas 1 y 5, y cómo sigue "1 o 2 ofertas al...".
 

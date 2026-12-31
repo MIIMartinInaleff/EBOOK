@@ -1,5 +1,7 @@
 # Palabras para buscar en Podio
 
+**Regla (Bilbao, contado por Martín):** elegir primero país y vertical, y usar palabras específicas. Nada de palabras simples como `ebook`, que traen lo que ve todo el mundo.
+
 Una palabra por búsqueda. Las marcadas con * salen del vivo de Matías; el resto son ideas para probar.
 
 ## Argentina
