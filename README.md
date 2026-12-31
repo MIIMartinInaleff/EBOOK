@@ -5,7 +5,7 @@
 | Necesito... | Archivo |
 |---|---|
 | Criterio de Matías: producto, embudo, testeo, números, escalado | `mentores/matias-etchevers/criterio.md` |
-| Criterio de Santiago Bilbao | `mentores/santiago-bilbao/criterio.md` (curso pago: no se sube mientras el repo sea público) |
+| Criterio de Santiago Bilbao | `mentores/santiago-bilbao/criterio.md` |
 | Cita textual del vivo (largo: buscar con grep, no leer entero) | `mentores/matias-etchevers/2026-12-28-negocio-de-los-ebooks/transcripcion.md` |
 | Mejores nichos | `mentores/sin-identificar/historia-nichos-y-testeo.md` |
 | Ofertas en observación | `investigacion/seguimiento.md` |
@@ -23,6 +23,10 @@
 - **Destino:** menos de 3 competidores fuertes en ese idioma. Si hay 3 o más, otro ángulo, subnicho o idioma.
 - **Testeo:** USD 50, CBO 1-1-10 (Martín usa USD 35, CBO 1-1-6). Sin ventas en 24 horas, se apaga.
 - **Escala:** +30% hasta dos veces por día, y sumar idiomas.
+
+## Dónde buscar y a dónde llevar (Santiago Bilbao, contado por Martín)
+- Buscar en inglés tier 1 y llevar a Latam tier 1, o al revés.
+- Solo si allá todavía no la están modelando.
 
 ## Métricas de Podio
 - **Anuncios:** los activos que Podio llegó a cargar, no el total real.
