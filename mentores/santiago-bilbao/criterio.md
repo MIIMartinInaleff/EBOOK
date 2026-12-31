@@ -8,7 +8,7 @@ Mentor de Matías Etchevers (según Martín). Fuente: notas y captura de su curs
 - **Regla 2: elegir verticales que den sostenibilidad:** renda extra, prosperidad, salud, bajar de peso, relaciones (disfunción eréctil), educación infantil / maternidad / niños / autismo / TDAH, educación, fitness, religión, psicología.
 
 ### Salud y bajar de peso
-- Contado por Martín (clase, 31/12/2026): no los probaría en inglés ni en Latam, por lo saturados que están.
+- Contado por Martín (clase, 31/12/2026): no correría tanto en eso en inglés ni en Latam, por lo saturados que están. Es baja prioridad, no una prohibición: hay mucho mercado.
 - **Contradicción:** la Regla 2 los incluye entre las verticales, y su segundo cerebro dice que se pueden correr en cualquier mercado con un buen mecanismo único (`claude/memory/decisiones-del-metodo.md`).
 - Para Martín, que arranca: evitarlos en inglés y Latam.
 
