@@ -36,6 +36,8 @@ Mentor de Matías Etchevers (según Martín). Fuente: notas y captura de su curs
 
 ## Criterios de selección de funnels winners
 - Captura (31/12/2026): complejidad del funnel = escalabilidad del funnel. Tipos: WhatsApp, TSL, quiz, quiz + VSL, VSL. El tipo depende del mercado.
+- Contado por Martín: van de menor a mayor. Cuanto más complejo, más difícil de copiar, más escalable y más sostenible a largo plazo. Quiz + VSL le gana a WhatsApp.
+- Contado por Martín: al buscar, priorizar ofertas con quiz + VSL; también sirven quiz o VSL.
 - Contado por Martín: se modela el mismo tipo de funnel que usa la oferta winner (si es TSL, TSL), llevado a otro mercado.
 - Textos de OTO 1 a 4 y downsell 1 a 4: `plantillas/textos-oto-y-downsell.txt` (documento pasado por Martín; trae textos, no HTML).
 
