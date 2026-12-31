@@ -25,6 +25,16 @@ Mentor de Matías Etchevers (según Martín). Fuente: notas y captura de su curs
 - Lo que funciona en inglés se lleva a Latam, y al revés.
 - Condición: que en el destino no la estén modelando ya.
 
+## Regla 6: expandirse después de validar
+- "Una vez validada en un mercado, puedes expandirte a demás mercados" (captura, 31/12/2026).
+- Mercados más y menos sofisticados: encontrar ofertas en los más sofisticados (Brasil) y traerlas a los menos sofisticados (Argentina). Lo hace mucha gente (contado por Martín; la captura solo nombra el tema).
+
+## Falta
+- Reglas 1 y 5, y cómo sigue "1 o 2 ofertas al...".
+
+## Sin confirmar de qué mentor es
+- En Latam te clonan mucho más rápido que si tirás la oferta en inglés (contado por Martín, 31/12/2026).
+
 ## Contra Matías Etchevers
 | Tema | Bilbao | Matías |
 |---|---|---|
@@ -36,3 +46,4 @@ Mentor de Matías Etchevers (según Martín). Fuente: notas y captura de su curs
 | Fácil de copiar | No modelar | Con 3 o más competidores fuertes, otro ángulo, subnicho o idioma |
 | Dónde buscar | Inglés tier 1 y Latam tier 1; también nombra Brasil | Argentina y Brasil (combo nº1), Francia, Italia, Checoslovaquia, EE.UU. |
 | Competencia en destino | Que no la estén modelando | Menos de 3 competidores fuertes |
+| Expandirse | Después de validar en un mercado | Al escalar, sumar idiomas |
