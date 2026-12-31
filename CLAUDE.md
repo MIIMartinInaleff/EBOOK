@@ -10,6 +10,7 @@ Repo para guardar clases de mentores y desarrollar criterio en la venta de ebook
 
 ## Separación con el Segundo Cerebro
 - `SegundoCerebro` (carpeta en la PC del usuario) es material de otra persona con experiencia. Es de SOLO LECTURA: no modificar, reorganizar ni agregarle nada.
+- No tomar precios ni costos de ahí: pueden estar viejos. Buscarlos en la web oficial, con fecha.
 - Todo lo nuevo (transcripciones, resúmenes, notas propias) va en este repo.
 
 ## Dónde está cada cosa
