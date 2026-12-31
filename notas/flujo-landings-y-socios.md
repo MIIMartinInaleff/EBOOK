@@ -15,3 +15,9 @@ Fuente: Martín, 31/12/2026. Dice que Santiago Bilbao arma las landings de forma
 - De cada una, anotar: socio, país donde ya vende, funnel que usa y país destino.
 - Mantener el mismo funnel y adaptar idioma, moneda y pasarela (`notas/pasarelas-por-pais.md`).
 - Nombres, links y números de las tiendas de socios no van al repo mientras sea público.
+
+## Crecer horizontal con una oferta de un socio (Martín, 31/12/2026)
+- Misma oferta y mismo programa, con nombre nuevo y jerga del país destino.
+- Todo separado de la original: marca, dominio, tienda, píxel, fanpage, checkout, scripts de seguimiento, links de imágenes, emails, textos legales y el PDF por dentro.
+- Testimonios: Martín confirma que son del mismo programa y que tienen los derechos. Se traducen y se actualiza el nombre del programa. No se cambia lo que contó la persona ni sus resultados, y no se inventan reseñas.
+- Antes de entregar, buscar en el HTML la marca, los links y los ID de la oferta original: no tiene que quedar ninguno.
