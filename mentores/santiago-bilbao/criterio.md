@@ -7,6 +7,11 @@ Mentor de Matías Etchevers (según Martín). Fuente: notas y captura de su curs
 - **Cantidad:** "1 o 2 ofertas al..." (nota cortada, falta completar).
 - **Regla 2: elegir verticales que den sostenibilidad:** renda extra, prosperidad, salud, bajar de peso, relaciones (disfunción eréctil), educación infantil / maternidad / niños / autismo / TDAH, educación, fitness, religión, psicología.
 
+### Salud y bajar de peso
+- Contado por Martín (clase, 31/12/2026): no los probaría en inglés ni en Latam, por lo saturados que están.
+- **Contradicción:** la Regla 2 los incluye entre las verticales, y su segundo cerebro dice que se pueden correr en cualquier mercado con un buen mecanismo único (`claude/memory/decisiones-del-metodo.md`).
+- Para Martín, que arranca: evitarlos en inglés y Latam.
+
 ## Regla 3: criterios para seleccionar ofertas
 - +45/50 anuncios activos y +1/2 semanas corriendo.
 - Priorizar las verticales de la Regla 2.
@@ -60,7 +65,7 @@ Fuente: segundo cerebro, consultado el 31/12/2026 (kit RAYO X, de Leandro, inclu
 |---|---|---|
 | No inventar | Sí | Sí [0:39:07] |
 | Volumen o criterio | El volumen gana | Rapidez con criterio; testear por testear le hizo perder plata [0:41:08] |
-| Bajar de peso | Lo incluye | "Está quemado" [1:27:22] |
+| Bajar de peso | No lo probaría en inglés ni Latam (ver contradicción en Regla 2) | "Está quemado" [1:27:22] |
 | Vara | +45/50 anuncios, +1/2 semanas | +50 anuncios, +10 días |
 | Marca personal | No modelar | La descarta |
 | Fácil de copiar | No modelar | Con 3 o más competidores fuertes, otro ángulo, subnicho o idioma |
