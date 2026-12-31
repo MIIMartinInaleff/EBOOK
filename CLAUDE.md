@@ -18,5 +18,6 @@ Empezar por `README.md`: tiene el índice y el filtro rápido. Abrir solo el arc
 - Exportaciones de Podio: procesarlas con `herramientas/podio.py` y actualizar `investigacion/seguimiento.md`.
 - Anotar siempre el mercado (país filtrado) de cada investigación y de cada oferta. Si el usuario no lo dice, preguntarlo.
 - Un solo criterio acumulado por mentor: `mentores/<nombre>/criterio.md`. Sumar ahí lo nuevo con su fuente, sin mezclar mentores. Transcripciones en `mentores/<nombre>/<fecha-tema>/transcripcion.md`.
+- Landings y tiendas de socios: seguir `notas/flujo-landings-y-socios.md` (HTML e imágenes por separado).
 - `notas/`: observaciones propias del usuario, indicando si un mentor las respalda.
 - Al agregar un archivo, sumarlo al índice de `README.md`.
