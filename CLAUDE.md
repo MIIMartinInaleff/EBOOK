@@ -17,6 +17,7 @@ Empezar por `README.md`: tiene el índice y el filtro rápido. Abrir solo el arc
 
 - Exportaciones de Podio: procesarlas con `herramientas/podio.py` y actualizar `investigacion/seguimiento.md`.
 - Anotar siempre el mercado (país filtrado) de cada investigación y de cada oferta. Si el usuario no lo dice, preguntarlo.
-- Clases nuevas: `mentores/<nombre>/<fecha-tema>/` con `criterio.md` y `transcripcion.md`.
+- Un solo criterio acumulado por mentor: `mentores/<nombre>/criterio.md`. Sumar ahí lo nuevo con su fuente, sin mezclar mentores. Transcripciones en `mentores/<nombre>/<fecha-tema>/transcripcion.md`.
+- Material de cursos pagos (Santiago Bilbao): no subirlo mientras el repo sea público.
 - `notas/`: observaciones propias del usuario, indicando si un mentor las respalda.
 - Al agregar un archivo, sumarlo al índice de `README.md`.
