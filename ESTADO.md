@@ -21,7 +21,7 @@ Actualizado: 01/01/2027 (UTC). Leer al empezar un chat nuevo y actualizar al cer
 3. Procesar los archivos de Podio que pase. Volver a medir Estrela Guia: faltan 40 anuncios con más de 7 días.
 4. Elegir oferta y país, revisar que no la estén modelando en destino.
 5. Rehacer la oferta de un socio para otro país cuando pase el link.
-6. Comparar Kie y ApiMart con una imagen y un video cortos, con su ok.
+6. Probar ApiMart con una imagen y un clip de Omni Ext, con su ok. Por precio, ApiMart para Omni e imágenes y Kie para Veo.
 
 ## Falta de las clases de Bilbao
 - Reglas 1 y 5, cómo sigue "1 o 2 ofertas al...", y el funnel promedio en Latinoamérica.

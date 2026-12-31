@@ -43,4 +43,16 @@ Fuente: segundo cerebro de Bilbao, solo lectura, consultado el 31/12/2026. Leer 
 | Omni, por segundo, 720p | USD 0,045 | USD 0,036 (segundo cerebro, sin confirmar) |
 | GPT Image 2, por imagen | USD 0,03 | USD 0,0085 |
 
-Fuentes: kie.ai/v3-api-pricing, kie.ai/gemini-omni, kie.ai/gpt-image-2, apimart.ai. Sugerencia: arrancar solo con Kie.
+Fuentes: kie.ai/v3-api-pricing, kie.ai/gemini-omni, kie.ai/gpt-image-2, apimart.ai. (Sugerencia de arrancar con Kie: reemplazada por la captura de abajo.)
+
+### ApiMart, captura de Martín (01/01/2027, página 1 de 3 de video)
+1 crédito = USD 0,10. Imagen de baja calidad: confirmar los números. Pueden ser precios "desde", según resolución.
+
+| Modelo | Créditos/s | USD/s | 30 s | 5 min |
+|---|---|---|---|---|
+| Grok Imagine 1.5 Ext | 0,102 | 0,0102 | 0,31 | 3,06 |
+| Gemini Omni 1.2 Flash Ext | 0,16 | 0,016 | 0,48 | 4,80 |
+| Kling V3 | 0,672 | 0,0672 | 2,02 | 20,16 |
+
+- Omni sale cerca de un tercio que en Kie (USD 0,045/s; puede no ser la misma versión). Con esto conviene ApiMart para Omni e imágenes, y Kie para Veo.
+- Falta ver: ficha de Omni Ext (resolución, segundos por clip, voz), Veo 3.1 e imágenes. No se ve HeyGen.
