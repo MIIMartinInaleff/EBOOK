@@ -56,3 +56,8 @@ Fuentes: kie.ai/v3-api-pricing, kie.ai/gemini-omni, kie.ai/gpt-image-2, apimart.
 
 - Omni sale cerca de un tercio que en Kie (USD 0,045/s; puede no ser la misma versión). Con esto conviene ApiMart para Omni e imágenes, y Kie para Veo.
 - Falta ver: ficha de Omni Ext (resolución, segundos por clip, voz), Veo 3.1 e imágenes. No se ve HeyGen.
+
+### Sincronizar labios en Kie (01/01/2027)
+- Volcengine, video + audio: USD 0,04/s. 30 s = USD 1,20; 5 min = USD 12. Audio hasta 240 s (lite) o 210 s (basic), así que una VSL de 5 min va en dos partes. Si el video es más corto que el audio, lo repite.
+- GPT-4o Image y GPT Image 2 cuestan lo mismo en Kie: USD 0,03 (1K).
+- Fuentes: kie.ai/volcengine-video-to-video-lip-sync, kie.ai/4o-image-api, kie.ai/gpt-image-2.
