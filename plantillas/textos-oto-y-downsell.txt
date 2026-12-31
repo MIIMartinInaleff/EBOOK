@@ -1,0 +1,94 @@
+HEADLINES Y SUBHEADLINES · OTO 1 a 4 + DOWNSELL 1 a 4
+=====================================================
+
+Cómo se pegan:
+- HEADLINE línea 1 -> va antes del <br> en el <h1>
+- HEADLINE línea 2 -> va adentro del <em> (sale en color de acento)
+- SUBHEADLINE      -> en el OTO va en <p class="oto__sub">; en el downsell, en el 1er <p class="ds__lead">
+Cambiá lo que está entre [CORCHETES].
+
+
+-----------------------------------------------------
+OTO 1  (la persona acaba de pagar)
+-----------------------------------------------------
+HEADLINE línea 1:  ⚠️ No cierres esta página
+HEADLINE línea 2:  estamos creando tu cuenta
+
+SUBHEADLINE:
+Estamos preparando tu acceso a [PRODUCTO PRINCIPAL]. Ya es tuyo y no lo vas a perder. Pero esta página aparece una sola vez: si la cerrás o volvés atrás, la oferta que estás por ver no vuelve.
+
+
+-----------------------------------------------------
+OTO 2
+-----------------------------------------------------
+HEADLINE línea 1:  ✅ Tu acceso ya está casi listo
+HEADLINE línea 2:  falta un último detalle
+
+SUBHEADLINE:
+Antes de entrar, mirá este video corto. Te muestro cómo [RESULTADO QUE PROMETE EL OTO 2] sin tener que [LO QUE MÁS LE CUESTA HOY]. Es una oferta que solo ves ahora, como cliente.
+
+
+-----------------------------------------------------
+OTO 3
+-----------------------------------------------------
+HEADLINE línea 1:  Esperá, todavía no entres
+HEADLINE línea 2:  esto es solo para clientes nuevos
+
+SUBHEADLINE:
+La mayoría de las personas que compran [PRODUCTO PRINCIPAL] se traba en [ERROR / PROBLEMA MÁS COMÚN]. Armé algo para que a vos no te pase. Mirá el video: son [X] minutos.
+
+
+-----------------------------------------------------
+OTO 4  (la última antes del acceso)
+-----------------------------------------------------
+HEADLINE línea 1:  🔓 Último paso
+HEADLINE línea 2:  y te llevo directo a tu acceso
+
+SUBHEADLINE:
+Esta es la última pantalla antes de entrar. Si querés [RESULTADO QUE PROMETE EL OTO 4] desde el primer día, esto es lo que te falta. Si no, con un clic seguís a tu acceso.
+
+
+=====================================================
+DOWNSELLS (uno después de cada OTO rechazado)
+Ponele un % distinto a cada ruleta: 50 / 40 / 35 / 30
+=====================================================
+
+-----------------------------------------------------
+DOWNSELL 1  ·  ruleta en 50%
+-----------------------------------------------------
+HEADLINE línea 1:  Esperá un segundo.
+HEADLINE línea 2:  No quiero que el precio sea el motivo.
+
+SUBHEADLINE:
+Si dijiste que no porque no lo necesitás, está perfecto: no te lo vuelvo a mostrar. Pero si fue por el precio, dejame hacer una cosa.
+
+
+-----------------------------------------------------
+DOWNSELL 2  ·  ruleta en 47%
+-----------------------------------------------------
+HEADLINE línea 1:  Antes de que sigas…
+HEADLINE línea 2:  te hago una última propuesta.
+
+SUBHEADLINE:
+Entiendo si ahora no es el momento. Pero [PRODUCTO DEL OTO 2] es lo que más piden los clientes después del primer mes. Probá tu suerte una vez y decidí con el precio nuevo.
+
+
+-----------------------------------------------------
+DOWNSELL 3  ·  ruleta en 53%
+-----------------------------------------------------
+HEADLINE línea 1:  Ok, te escucho.
+HEADLINE línea 2:  Probemos de otra forma.
+
+SUBHEADLINE:
+No te voy a insistir con el mismo precio. Girá la ruleta: el descuento que salga queda aplicado solo en esta pantalla.
+
+
+-----------------------------------------------------
+DOWNSELL 4  ·  ruleta en 45%
+-----------------------------------------------------
+HEADLINE línea 1:  Una sola cosa más
+HEADLINE línea 2:  y te dejo entrar.
+
+SUBHEADLINE:
+Es la última vez que ves [PRODUCTO DEL OTO 4] con descuento. Después de esta pantalla vuelve a su precio normal. Un giro y listo.
+
