@@ -41,6 +41,14 @@ Mentor de Matías Etchevers (según Martín). Fuente: notas y captura de su curs
 - Contado por Martín: se modela el mismo tipo de funnel que usa la oferta winner (si es TSL, TSL), llevado a otro mercado.
 - Textos de OTO 1 a 4 y downsell 1 a 4: `plantillas/textos-oto-y-downsell.txt` (códigos HTML en la misma carpeta, ver `plantillas/README.md`).
 
+### ¿Mantener o cambiar el funnel de la winner?
+Fuente: segundo cerebro, consultado el 31/12/2026 (kit RAYO X, de Leandro, incluido por Bilbao; y método de renovación).
+- **Primero, el mismo formato** (quiz, landing, TSL) y la misma estructura, localizado al mercado destino. Cambiar el formato es "cambiar justo la variable que ya ganó" (`RAYO_X/doctrina/09_RAYO_X.md`, 9.1).
+- **Después, una sola variable por vez**, con dato propio, aparte y marcada (misma doctrina, 9.2).
+- Caso en contra de cambiar antes: achicaron un quiz de 22 a 6 preguntas y cambiaron el cobro; el propio caso lo marca como error (`CASO_suelo_pelvico_dr_kegel.md`).
+- Si la oferta se comoditiza: la clave es la diferenciación, con ángulos, guiones y formatos nuevos (`renovacion-creativos/references/01-metodo.md`, 11).
+- **Idea de Martín:** pasar una TSL a quiz + VSL para que escale más. No aparece dicha así en lo consultado. Es compatible como segundo paso, con la oferta ya vendiendo.
+
 ## Falta
 - Reglas 1 y 5, y cómo sigue "1 o 2 ofertas al...".
 
