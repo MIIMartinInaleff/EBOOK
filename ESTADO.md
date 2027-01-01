@@ -9,7 +9,9 @@ Actualizado: 01/01/2027 (UTC). Leer al empezar un chat nuevo y actualizar al cer
 
 ## Conexiones
 - Entorno: ECOM E. Hosts habilitados: `api.kie.ai`, `api.apimart.ai`, `www.youtube.com`.
-- `KIE_API_KEY`: guardada como variable, sin probar. `APIMART_API_KEY`: el 01/01/2027 no figuraba en el entorno.
+- Claves probadas el 01/01/2027 (UTC), solo consultando saldo:
+  - `KIE_API_KEY`: funciona, 244 créditos.
+  - `APIMART_API_KEY`: reconocida, pero con saldo USD 0. Rechaza todo (error 402), incluso ver saldo y modelos, hasta cargar saldo.
 - Ver saldo de Kie sin gastar: GET `https://api.kie.ai/api/v1/chat/credit` con `Authorization: Bearer`.
 - ApiMart: base `https://api.apimart.ai/v1`, mismo tipo de autorización.
 - Segundo cerebro: carpeta `SegundoCerebro` en su PC, solo lectura. Si se corta, pedir la carpeta de nuevo.
@@ -18,12 +20,12 @@ Actualizado: 01/01/2027 (UTC). Leer al empezar un chat nuevo y actualizar al cer
 - Impultienda: falta conectarla.
 
 ## Próximos pasos
-1. Probar las dos claves mirando el saldo.
+1. Cargar saldo en ApiMart (lo decide Martín) y volver a probar. Kie ya se puede usar.
 2. Búsqueda en Brasil: un nicho y 60 a 100 frases específicas (promesa, plazo, mecanismo, formato). Sugerido: relaciones (alma gemela). Priorizar quiz + VSL, quiz o VSL.
 3. Procesar los archivos de Podio que pase. Volver a medir Estrela Guia: faltan 40 anuncios con más de 7 días.
 4. Elegir oferta y país, revisar que no la estén modelando en destino.
 5. Rehacer la oferta de un socio para otro país cuando pase el link.
-6. Probar ApiMart con una imagen y un clip de Omni Ext, con su ok. Por precio, ApiMart para Omni e imágenes y Kie para Veo.
+6. Probar ApiMart con una imagen y un clip de Omni Ext, con su ok. Por precio, ApiMart para Omni e imágenes y Kie para Veo. Requiere cargar saldo en ApiMart.
 
 ## Falta de las clases de Bilbao
 - Reglas 1 y 5, cómo sigue "1 o 2 ofertas al...", y el funnel promedio en Latinoamérica.
