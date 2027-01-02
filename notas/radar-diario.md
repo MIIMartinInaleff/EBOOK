@@ -35,6 +35,8 @@ Cerrar con una lectura: 🟢 sigue bien, 🟡 atención, 🔴 cambió algo impor
 Si la antigüedad no se puede calcular con lo que muestra el conector, decir "sin medir".
 
 ## Ronda
+**Tope: 50 búsquedas en total**, sumando el seguimiento de testeos (la primera ronda hizo unas 80). Si no alcanza, priorizar testeos y dejar anotado qué faltó.
+
 1. **Fijos todos los días:** Argentina, Brasil y EE. UU.
 2. **Rotativo:** lunes México, martes Reino Unido, miércoles España, jueves Italia, viernes Francia, sábado Alemania, domingo Colombia.
 3. Entre 20 y 35 búsquedas. Nichos: relaciones, renta extra y manualidades, infantil y maternidad, fe, psicología, educación, fitness y vitalidad. Baja prioridad: bajar de peso y salud.
