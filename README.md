@@ -20,6 +20,7 @@
 | Búsqueda de vitalidad masculina y testosterona | `investigacion/busqueda-vitalidad.md` |
 | Panorama Latam → inglés y Europa: candidatas y huecos | `investigacion/panorama-latam-europa.md` |
 | Notas crudas de ese panorama (buscar con grep) | `investigacion/panorama-latam-europa-notas.md` |
+| Huecos en países chicos (Chequia, Croacia y otros) | `investigacion/huecos-paises-chicos.md` |
 | Ofertas elegidas para testear y resultados | `investigacion/posibles-testeos.md` |
 | Palabras para buscar, por nicho y país | `investigacion/palabras-clave.md` |
 | Datos crudos de Podio (buscar con grep) | `investigacion/podio/*.csv` |

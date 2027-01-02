@@ -14,6 +14,7 @@ Ofertas elegidas para testear. Las que todavía se están mirando van en `seguim
 | 150 moldes de bolsos, "cosé y vendé" (modelo: Taschenkiste y La Boîte à Sacs, Alemania y Francia) | Renta extra | Inglés (EE. UU.) | Chicos; Solar Libri probó algo igual y casi lo apagó | Por definir | Candidata: 71 activos, unos 39 con más de 7 días. Falta la landing. Ver `panorama-latam-europa.md` |
 | 100 cartas para parejas (modelo: O Jogo do Desejo, Brasil) | Relaciones | EE. UU., Italia o Francia | 1 parecida y chica en EE. UU. | "Noche de cita", no explícito | Candidata: 51 activos, unos 8 con más de 7 días. Falta la landing |
 | 21 días de oración por los hijos (modelo: Missionária Flávia, Brasil) | Fe / madres | EE. UU. o Italia | Ninguna igual vista | Por definir | Candidata: 127 activos, antigüedad sin confirmar, 994 apagados. Falta la landing |
+| Pack de diseños para láser (modelo: Ultimate Pack Láser PRO, Brasil) | Renta extra | Croacia y vecinos, o Chequia | Ninguno en idioma local visto | "No dibujes de cero" | Candidata: 127 activos, unos 20 con más de 7 días. Falta la landing |
 | Abuela Zaira (mazoabuelagitana) | Espiritualidad | Por definir (no Argentina como destino final) | Por revisar | Por definir | Elegida, sin lanzar |
 
 ## Antes de lanzar

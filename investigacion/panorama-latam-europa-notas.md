@@ -55,3 +55,13 @@ BR otros: menopausa receitas 41 (medicos, marcas personales); adestramento ebook
 LATAM: "ganar dinero plantillas PDF" 19, flojo. "apego ansioso guia" 22: red de quiz de infancia en USD (Trent Kowalski, Noah Bennett, Marlowe Kensington), no es ebook latino.
 Bordado papel Jesus: FR ALL 0, IT ALL 2 (un local de ajuares, no es lo mismo).
 Flavia "filha": 44 activos, todos desde 29/12 (0 viejos). Rosa Maria Jesus en FR/DE/ES/GB/PT: 0 ALL.
+--- tandas 15-16 (segunda vuelta, 02/01/2027)
+Alfabetizacao atividades PDF BR 714: muchas paginas chicas R$19,90-29,90 (Pingo & Caju 1563971230138777, Universo do Aprender 1379318881934451, Plus Conhecimento 1253230997873528). Arquivos prontos para vender BR 538 (Andressa 1496060803597955, Atelie 365 1547367288456847 estacional). Bonecas de pano BR 41: Aline Dantas (1104967666033293) 3 activos nuevos = chica.
+Ansiedade exercicios BR 118, ritual prosperidade BR 31, erecao exercicios guia BR 1, receita caseira potencia BR 2, sucos homem 40 BR 0: flojo.
+AR patrones para vender PDF 64, MX emprender moldes 73 (Biblioteca Digital 1562977030229367: yeso y pan, 20 nuevos), LATAM ingreso extra patrones 24: chicas.
+Novelas (total no sirve): salvar casamento guia, perguntas para casal, cartas para parejas, faca e venda moldes.
+--- tandas 17-21 paises chicos: ver huecos-paises-chicos.md
+testosteron: CZ 126 (Andros clinica, Primulus, Claire Bennett quiz, MUDr. Alena Prochazkova 50%), HR 64 activos / 3617 ALL, SK 101, HU 266 (EmporiaShilajit), GR 26, BG 129 (ShilaVita). erekce CZ 127. potencija HR 1.
+"testosteron kniha PDF" CZ/SK 0; "muskarci testosteron e-knjiga" HR 0; "testoszteron receptek" HU 0 (frases largas). DN testosterona (113144538294096) en 9 paises del este: 0.
+Laser: HR/SI/RS/BA "laser datoteke" 10 y "lasersko rezanje projekti" 2, nada igual; "lasersko graviranje" 22 talleres. CZ "laserove rezani" 12 metalurgicas. SK 0. NL 3 nada. PL 14: Ciecie Laserowe (1222912370904252) +700.000, agosto 2026. RO 49: Biblioteca Laser (1487922577728610), Digital Corner (1358074294058687). HU 8: Clear Guides (1510383748814586). GR 174. FR 390: La bibliotheque de decoupe laser (1379846258555288). DE 126: Digital Creator (1495795056943672). Plantillas Premium (1434763969725651) ES +700.000.
+Parejas: PL "pytania dla par" 139 ruido, sin iguales entre los primeros 10.

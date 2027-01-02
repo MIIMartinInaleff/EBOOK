@@ -96,3 +96,7 @@ Una palabra por búsqueda. Las marcadas con * salen del vivo de Matías; el rest
 | 02/01/2027 | cartamodelli PDF; ricette testosterone naturale; 21 giorni preghiera figli; esercizi sulla sedia | Italia (nube) | 69, 444, 79 y 411; suplementos y redes grandes en la segunda y la cuarta |
 | 02/01/2027 | patrons couture PDF; recettes testostérone naturelle; séduire femme messages guide; 150 Psaumes expliqués | Francia (nube) | 81, 5, 187 y 127 |
 | 02/01/2027 | Schnittmuster PDF | Alemania (nube) | Buena: 97; salió Taschenkiste |
+| 02/01/2027 | testosteron; erekce; laserové řezání; střihy PDF kabelky | Chequia (nube) | 126, 127, 12 y 14. Las dos primeras: suplementos y clínicas |
+| 02/01/2027 | testosteron; potencija; krojevi šivanje; lasersko graviranje | Croacia y vecinos (nube) | 64, 1, 27 y 22. Usar una sola palabra |
+| 02/01/2027 | táska szabásminta; πατρόν τσάντες; чанти кройки | Hungría, Grecia y Bulgaria (nube) | 172, 100 y 67: bolsos ocupado |
+| 02/01/2027 | laser cut files bundle; fichiers découpe laser; Laser Dateien Vorlagen | EE. UU., Francia y Alemania (nube) | 63, 390 y 126: láser ocupado |

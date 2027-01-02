@@ -68,6 +68,12 @@ Seguirlo siempre que Martín pida buscar productos.
 - **Error del 02/01/2027:** Claude dijo que nadie vendía La Biblia a crochet en EE. UU. y le faltaban los pasos 4 y 5.
 - **El conector busca por texto** y devuelve página, título y fechas. No muestra imagen ni video: eso lo ve Martín en la Biblioteca.
 
+### Huecos en países chicos (02/01/2027, Biblioteca de Anuncios)
+- Hueco, según Martín: un lugar donde la gente tiene el problema y nadie vende la solución.
+- Señal buena: hay anuncios del problema (suplementos, clínicas, talleres) y ninguno del ebook.
+- Probar una sola palabra en el idioma local antes de decir que no hay nadie.
+- Mirar páginas que lanzan en muchos idiomas chicos (Neuralforkids) para sacar ideas. Detalle en `investigacion/huecos-paises-chicos.md`.
+
 ## 5. Cómo trabajamos
 1. Claude busca en Brasil con muchas frases de 2 o 3 palabras.
 2. Cruza con México a fondo. Si ya está escalada ahí, mira Europa.
