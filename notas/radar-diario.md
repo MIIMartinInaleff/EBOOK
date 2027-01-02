@@ -9,11 +9,11 @@ Traer los últimos cambios de la rama. Toda la investigación hecha hasta ahora 
 |---|---|
 | En qué quedamos y qué decidió Martín | `ESTADO.md` |
 | Ofertas ordenadas y detalle de cada una | `investigacion/ranking.md` |
-| Cómo elegir | `notas/criterio-de-trabajo.md` y los `criterio.md` de cada mentor en `mentores/` |
+| **Cómo elegir (obligatorio):** Matías, Santiago, cerebro y lo aprendido | `notas/filtro-del-radar.md`. Detalle: `notas/criterio-de-trabajo.md` y los `criterio.md` de `mentores/` |
 | Frases que sirven y las que no | `investigacion/palabras-clave.md` |
 | Lo ya visto por país | archivos `panorama-*.md`, `competencia-argentina.md` y `seguimiento.md` de `investigacion/` |
 | Dudas ya resueltas | `notas/dudas-resueltas.md` |
-| Rondas anteriores | `investigacion/radar/` |
+| Rondas anteriores y páginas ya medidas | `investigacion/radar/` y su `historial.md` |
 
 Leer completos los cuatro primeros. En el resto, buscar por nombre o ID de página antes de presentar una oferta como nueva: si ya figura, decir qué cambió. No leer transcripciones enteras.
 
@@ -41,17 +41,17 @@ Si la antigüedad no se puede calcular con lo que muestra el conector, decir "si
 4. Usar frases que ya funcionaron y probar al menos 5 nuevas por día.
 5. Solo ofertas nuevas. Medir por página: activos menos los de los últimos 7 días. Base: 40 con más de 7 días.
 6. **Pepita de oro (Matías [1:20:24]):** 7 a 14 días, escaló rápido y no salió de su país. Si no cumple, va "en observación".
-7. Descartar marcas personales, WhatsApp, apps, suscripciones, suplementos, productos físicos y novelas. Separar lo estacional.
+7. Descartar marcas personales, WhatsApp, apps, suscripciones, suplementos, productos físicos (salvo libros) y novelas. Separar lo estacional. El detalle y de quién es cada regla están en `filtro-del-radar.md`.
 8. En el país destino, mirar activos y apagados por página.
 9. Volver a medir las que están en observación y Mundo pequeños (1527276250469328) en Argentina.
 
 ## Guardar
-Un archivo por día, `investigacion/radar/AAAA-MM-DD.md`. Sumar frases a `palabras-clave.md` y tocar `ranking.md` solo si algo lo merece. Commit y push a la rama de trabajo.
+Un archivo por día, `investigacion/radar/AAAA-MM-DD.md`, y cada página medida en `historial.md`. Sumar frases a `palabras-clave.md` y tocar `ranking.md` solo si algo lo merece. Commit y push a la rama de trabajo.
 
 ## Mensaje a Martín
 - **Primero, un cuadro de sus testeos:** oferta, cómo va, otros países, movimiento en Argentina y semáforo.
 - Después, las ofertas nuevas:
-- Máximo 3 ofertas, de mejor a peor: oferta con link, sale de, la llevaríamos a, anuncios activos (con +7 días) y por qué.
+- Máximo 3 ofertas, de mejor a peor: oferta con link, sale de, la llevaríamos a, anuncios activos (con +7 días), nota (A, B u Observar) y por qué, diciendo qué reglas cumple y de quién son.
 - Una línea con lo que subió o bajó, y qué landing tiene que pasar.
 - Si no hay nada bueno, decirlo en una línea, sin rellenar.
 
