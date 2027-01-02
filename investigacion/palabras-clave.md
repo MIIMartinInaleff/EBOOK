@@ -68,3 +68,19 @@ Una palabra por búsqueda. Las marcadas con * salen del vivo de Matías; el rest
 | 02/01/2027 | patrones PDF; moldes tamaño real; guía digital bonos garantía | México (nube) | Buena: 656, 222 y 432; mucho producto digital. Salieron Katie McDow, Aztheca y Saber Cristão |
 | 02/01/2027 | planos carpintería; proyectos MDF; planos muebles PDF; plantillas imprimibles | México (nube) | Buena: 206, 176, 71 y 65; vendedores digitales |
 | 02/01/2027 | cajones bocinas; cajón subwoofer; bocinas medidas; cajas altavoces | México (nube) | Mala: tiendas de audio y autos |
+| 02/01/2027 | renda extra projetos PDF; moldes feltro vender; livro sensorial feltro | Brasil (nube) | Muy buena: 42, 76 y 20, casi todo del tema |
+| 02/01/2027 | renda extra artesanato; renda extra moldes prontos; sabonete artesanal receitas | Brasil (nube) | Buena: 475, 340 y 62; salieron los cuadros de fe y el bordado en papel |
+| 02/01/2027 | TDAH atividades imprimir; arquivos corte laser; artes sublimação canecas | Brasil (nube) | Buena: 89, 125 y 202; packs muy baratos y nuevos |
+| 02/01/2027 | marcenaria retalhos madeira (activos y apagados) | Brasil (nube) | Buena: 426 |
+| 02/01/2027 | renda extra receitas vender; renda extra apostila | Brasil (nube) | Regular: 1.486 y 369; comida, cursos y WhatsApp |
+| 02/01/2027 | velas aromáticas apostila; marcenaria lucrar projetos; faça e venda moldes | Brasil (nube) | Regular: 21, 12 y 361 |
+| 02/01/2027 | costura criativa vender moldes; sobras de madeira; bordado no papel | Brasil (nube) | Mala: novelas y ruido. No repetir |
+| 02/01/2027 | bijuteria resina flores curso | Brasil (nube) | 0 anuncios |
+| 02/01/2027 | libro sensorial fieltro; libros sensoriales moldes; moldes fieltro | México (nube) | Muy buena: 149 y 379 con apagados, 85 activos |
+| 02/01/2027 | sobrantes de madera; jabones artesanales recetas (con apagados) | México (nube) | Buena: 741 y 2.148; muestra quién ya probó |
+| 02/01/2027 | plantillas madera carpintería; moldes vende emprende; ingresos extra manualidades | México (nube) | Regular: 6, 7 y 32; mucho WhatsApp |
+| 02/01/2027 | bordado en papel | México (nube) | Mala: 13.882, casinos y ruido |
+| 02/01/2027 | scrap wood projects; felt patterns templates PDF; paper embroidery patterns | EE. UU. (nube) | Buena para ver vendedores: 56, 113 y 5.096 (esta mezclada con novelas) |
+| 02/01/2027 | make and sell patterns; quiet book patterns; felt sensory book; felt book sew | EE. UU. (nube) | Mala: novelas |
+| 02/01/2027 | libro sensoriale feltro; cartamodelli feltro (con apagados) | Italia (nube) | Muy buena: 394 y 667 |
+| 02/01/2027 | Holzreste Projekte (DE); avanzi di legno (IT); chutes de bois (FR) | Europa (nube) | Buena la alemana (71); malas las otras dos |

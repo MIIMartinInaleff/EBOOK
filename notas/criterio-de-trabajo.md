@@ -38,7 +38,13 @@ Antes de inventarlo, mirar qué ofrece la competencia después de pagar. Fuente:
 - **Order bump** va dentro del checkout, antes de pagar. **Upsell** va después.
 - El conector no muestra impresiones ni landing: las capturas de Martín completan eso.
 - **Mirar también los apagados en el país destino.** Cajas de sonido daba 0 activos en México, pero 3 páginas ya la habían probado y apagado. Sin activos no quiere decir virgen.
-- **Separar lo estacional:** en fechas fuertes, medir aparte los anuncios de temporada.
+- **Separar lo estacional (Martín, 02/01/2027: "algunos productos son de temporada por Navidad, hay que tener cuidado"):** en fechas fuertes, medir aparte los anuncios de temporada.
+  - Ejemplos vistos: pesebre a crochet (Katie McDow), +82 moldes de Navidad en madera (Maison Solutions), rutinas de vacaciones (Fernanda Oliveira).
+  - Señales: la fecha en el título o los bonos (Adviento, velas de Navidad), y "regalo" o "llega a tiempo" en diciembre.
+  - Una oferta que no es de Navidad también puede estar inflada por los regalos (libros de fieltro, crochet). Volver a medir después de Reyes, el 09/01.
+  - Interpretación: guardar las estacionales buenas y prepararlas con tiempo para la próxima temporada. Las de la Biblia pueden tener otro empuje en Pascua (28/03/2027).
+- **Cambiar el ángulo, no la oferta (Matías [1:33:08] y pedido de Martín):** buscar lo que ya funciona en cualquier nicho y preguntar si se puede girar a renta extra ("hacelo y vendelo"). Revisar si alguien ya usa ese ángulo en el destino. Ver `investigacion/busqueda-renta-extra.md`.
+- **Contar por producto, no por página:** una página con 56 o 64 activos puede tener muchos productos de 4 anuncios (Babi Método OS, Solución Express).
 - Un 0 en una frase no prueba que no haya competencia: probar varias, con las palabras de ese país.
 
 ## Checklist para cada búsqueda de producto
