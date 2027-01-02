@@ -7,6 +7,7 @@ Actualizado: 02/01/2027 (UTC). Leer al empezar un chat nuevo y actualizar al cer
 - Mensajes breves y con cuadros.
 - El repo es público y no le importa: subir todo directo. Afuera quedan solo claves y datos de socios.
 - Antes de gastar plata o activar algo, pedirle el ok.
+- **Prioriza la acción (02/01/2027):** juntar unas cuantas ofertas ahora y testear lo antes posible. Volver a medir una oferta es un control en paralelo, nunca un motivo para frenar.
 
 ## Conexiones
 - Entorno: ECOM E. Hosts habilitados: `api.kie.ai`, `api.apimart.ai`, `www.youtube.com`, `caixas-acusticas.vercel.app`, `elbelenaganchillo.vercel.app`, `discipulado-uno-a-uno.netlify.app`. Martín acepta habilitar cada landing que pase: pedirlo directo.
