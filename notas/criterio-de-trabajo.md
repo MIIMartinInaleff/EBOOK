@@ -45,6 +45,9 @@ Antes de inventarlo, mirar qué ofrece la competencia después de pagar. Fuente:
   - Interpretación: guardar las estacionales buenas y prepararlas con tiempo para la próxima temporada. Las de la Biblia pueden tener otro empuje en Pascua (28/03/2027).
 - **Cambiar el ángulo, no la oferta (Matías [1:33:08] y pedido de Martín):** buscar lo que ya funciona en cualquier nicho y preguntar si se puede girar a renta extra ("hacelo y vendelo"). Revisar si alguien ya usa ese ángulo en el destino. Ver `investigacion/busqueda-renta-extra.md`.
 - **Contar por producto, no por página:** una página con 56 o 64 activos puede tener muchos productos de 4 anuncios (Babi Método OS, Solución Express).
+- **Ver la landing antes de proponer un ángulo (02/01/2027):** Claude propuso "hacé y vendé" para los libros de fieltro sin haberla visto, y el modelo ya lo usaba. El título del anuncio no muestra el ángulo.
+- **Muchos apagados y pocos activos viejos:** puede ser testeo fuerte o anuncios bajados. Anotarlo como riesgo, sobre todo en salud.
+- **Al presentar una oferta, decir siempre la ruta:** dónde la vimos → a dónde la llevamos (pedido de Martín).
 - Un 0 en una frase no prueba que no haya competencia: probar varias, con las palabras de ese país.
 
 ## Checklist para cada búsqueda de producto

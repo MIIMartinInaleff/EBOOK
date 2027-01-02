@@ -10,7 +10,7 @@ Actualizado: 02/01/2027 (UTC). Leer al empezar un chat nuevo y actualizar al cer
 - **Prioriza la acción (02/01/2027):** juntar unas cuantas ofertas ahora y testear lo antes posible. Volver a medir una oferta es un control en paralelo, nunca un motivo para frenar.
 
 ## Conexiones
-- Entorno: ECOM E. Hosts habilitados: `api.kie.ai`, `api.apimart.ai`, `www.youtube.com`, `caixas-acusticas.vercel.app`, `elbelenaganchillo.vercel.app`, `discipulado-uno-a-uno.netlify.app`. Martín acepta habilitar cada landing que pase: pedirlo directo.
+- Entorno: ECOM E. Hosts habilitados: `api.kie.ai`, `api.apimart.ai`, `www.youtube.com`, `caixas-acusticas.vercel.app`, `elbelenaganchillo.vercel.app`, `discipulado-uno-a-uno.netlify.app`, `www.paravoce.online`, `www.fieltroemprendedor.online` (bloquea robots igual). Martín acepta habilitar cada landing que pase: pedirlo directo.
 - Claves probadas el 01/01/2027 (UTC), solo consultando saldo:
   - `KIE_API_KEY`: funciona, 244 créditos.
   - `APIMART_API_KEY`: reconocida, pero con saldo USD 0. Rechaza todo (error 402), incluso ver saldo y modelos, hasta cargar saldo.
@@ -30,10 +30,11 @@ Actualizado: 02/01/2027 (UTC). Leer al empezar un chat nuevo y actualizar al cer
 1. Cargar saldo en ApiMart (lo decide Martín) y volver a probar. Kie ya se puede usar.
 2. **Cajas de sonido (Brevettro), elegida el 02/01/2027: destino en duda.** En México hoy no la vende nadie, pero 3 páginas la probaron y la apagaron. Martín tiene que decidir si sigue ahí, cambia de destino o cambia de oferta. El plan B (moldes de neceseres) no sirve para México: muy trabajado. Ver `investigacion/panorama-mexico.md`.
    - **Candidata nueva:** La Biblia a crochet (Katie McDow), de México a inglés. En EE. UU. ya corre en español y alguien la probó en inglés y la apagó. En Brasil no está escalada. Falta su landing y confirmar 40 con más de 7 días.
-   - **Candidata de renta extra:** páginas sensoriales de fieltro (Mejor Método) para México, con el ángulo "hacé y vendé". 31 con más de 7 días. Falta la landing. Ver `investigacion/busqueda-renta-extra.md`.
+   - **Candidata de renta extra:** páginas sensoriales de fieltro (Mejor Método). Vista en México, sugerida para EE. UU. en inglés: en México el modelo ya usa "hacé y vendé" a USD 5. Landing vista. Ver `investigacion/busqueda-renta-extra.md`.
+   - **Candidata de vitalidad:** recetario de shots para hombres, de Brasil a EE. UU. o México. Falta la landing. Ver `investigacion/busqueda-vitalidad.md`.
    - Volver a medir el 09/01/2027, pasado Reyes: Brevettro, Katie McDow, Aztheca Store, Bafle Pro, Mejor Método, Mariana Duarte, Maria dos Milagres, Quadros de Retalhos, Earl.hutchins y Segredo da Sobra Lucrativa.
    - Vistas el 02/01/2027: el belén a crochet (Katie McDow) y Discipulado Uno a Uno (Saber Cristão, ocupado en inglés). Ver `investigacion/landings-crochet-y-discipulado.md`.
-   - Landings por ver: Mejor Método, Fieltro Emprendedor, La Biblia a crochet, Lucia Cimenes, Nerva Vita, Pilates con rosario y Clube do Idioma. Claude pasa el link de la Biblioteca y Martín trae la landing.
+   - Landings por ver: shots de vitalidad (Brasil), páginas DN de testosterona, La Biblia a crochet, Lucia Cimenes, Nerva Vita, Pilates con rosario y Clube do Idioma. Claude pasa el link de la Biblioteca y Martín trae la landing.
 3. Procesar los archivos de Podio que pase. Volver a medir Estrela Guia: faltan 40 anuncios con más de 7 días.
 4. Armar la carpeta de la oferta elegida en `Mis Ofertas`.
 5. Rehacer la oferta de un socio para otro país cuando pase el link.

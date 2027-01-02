@@ -28,7 +28,16 @@ Cruza dos verticales de Bilbao (renta extra y niños). **Todavía no llega a la 
 - **Italia:** muy probado: 394 entre activos y apagados, al menos 5 páginas. Una usa "10 € di feltro. Un libro fatto a mano da 50 €", buen gancho de ganancia.
 - **Inglés:** solo se vio Solución Express. "felt sensory book" y "quiet book patterns" traen novelas, así que no alcanza para decir que está libre.
 
-**Ángulo posible (interpretación):** la página más fuerte vende "50 páginas con moldes". Girarlo a "hacé y vendé libros sensoriales", con calculadora de costo y precio, lista de materiales y textos para vender por WhatsApp. En México Fieltro Emprendedor ya lo prueba con pocos anuncios: el ángulo no es inédito y todavía no mostró volumen.
+### Landing de Mejor Método (vista el 02/01/2027, www.paravoce.online/sensoriales)
+- **Ya usa renta extra, y fuerte:** "¡50 páginas con molde a tamaño real: hazlo y véndelo muy bien!" y el cierre "Empieza tu primer encargo hoy". Habla de encargos, baby shower y nombre del nene en la tapa.
+- **Producto:** PDF de más de 100 páginas; 50 páginas sensoriales en 5 libros de 10 (aprendizajes, granja, mar, mi día, dinosaurios y espacio), moldes, paso a paso, versión sin coser y guía de seguridad por edad.
+- **Precio:** USD 5, tachado USD 19. Un solo plan, sin bonos separados. Garantía de 7 días y reloj de 15 minutos. Cobra por Hotmart.
+- **Orden:** gancho → por qué lo piden → para quién es → qué recibís → regalo → los 5 libros → fotos de las 50 páginas → "¿nunca has cosido?" → cuánto cuesta y cuánto se cobra → garantía → oferta → preguntas.
+- **No tiene:** calculadora de ganancias, lista de precios, textos para vender ni testimonios. El checkout no se miró: puede haber bumps o upsells.
+
+**Corrección:** antes se proponía girarla a "hacé y vendé" como ángulo propio para México. No sirve como diferencia: el más fuerte ya lo usa. Fieltro Emprendedor también, con muy pocos anuncios; Martín la descartó (dice que es de Argentina) y su landing no se pudo leer porque bloquea robots.
+
+**Ruta sugerida (interpretación):** de México a EE. UU. en inglés, con el mismo funnel y sumando calculadora y textos de venta. En México se competiría contra el mismo vendedor, mismo ángulo y USD 5.
 
 **En contra:** se lanzó el 19/12 y es un producto de regalo, puede estar inflado por Navidad. Los 31 anuncios se crearon en una sola tanda. Hay que remedir el 09/01/2027.
 

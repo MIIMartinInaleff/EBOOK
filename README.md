@@ -17,6 +17,7 @@
 | Landings del belén a crochet y de Discipulado Uno a Uno | `investigacion/landings-crochet-y-discipulado.md` |
 | Análisis de la oferta de cajas de sonido (Brevettro) | `investigacion/oferta-cajas-de-sonido.md` |
 | Búsqueda de renta extra y ofertas para girar a ese ángulo | `investigacion/busqueda-renta-extra.md` |
+| Búsqueda de vitalidad masculina y testosterona | `investigacion/busqueda-vitalidad.md` |
 | Ofertas elegidas para testear y resultados | `investigacion/posibles-testeos.md` |
 | Palabras para buscar, por nicho y país | `investigacion/palabras-clave.md` |
 | Datos crudos de Podio (buscar con grep) | `investigacion/podio/*.csv` |

@@ -84,3 +84,8 @@ Una palabra por búsqueda. Las marcadas con * salen del vivo de Matías; el rest
 | 02/01/2027 | make and sell patterns; quiet book patterns; felt sensory book; felt book sew | EE. UU. (nube) | Mala: novelas |
 | 02/01/2027 | libro sensoriale feltro; cartamodelli feltro (con apagados) | Italia (nube) | Muy buena: 394 y 667 |
 | 02/01/2027 | Holzreste Projekte (DE); avanzi di legno (IT); chutes de bois (FR) | Europa (nube) | Buena la alemana (71); malas las otras dos |
+| 02/01/2027 | vitalidade masculina; shots receitas naturais homem (activos y apagados) | Brasil (nube) | Muy buena: 604, 38 y 457; salió el recetario de shots |
+| 02/01/2027 | testosterona guia; homens 40 protocolo testosterona; ereção natural receita | Brasil (nube) | Regular: 46, 61 y 109; médicos, novelas y las páginas DN |
+| 02/01/2027 | exercícios kegel homens; treino em casa homens 40+ calistenia | Brasil (nube) | 53 y 176, casi todo apps |
+| 02/01/2027 | testosterona guía; vitalidad masculina; recetas vitalidad masculina; shots naturales hombres | México (nube) | Regular: 28, 540, 4 y 4; suplementos y apps |
+| 02/01/2027 | testosterone recipes; male vitality natural recipes; increase testosterone naturally guide; men vitality shots recipes | EE. UU. (nube) | Regular: suplementos, dietas y ruido |
