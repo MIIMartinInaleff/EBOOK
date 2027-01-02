@@ -3,7 +3,19 @@
 Pedido por Martín el 02/01/2027. Tarea programada todos los días a las 11:38 de Argentina, sin que la pida. Cada ronda corre en un chat nuevo, en la nube: no necesita su compu prendida.
 
 ## Antes de empezar
-Traer los últimos cambios de la rama. Mirar `ranking.md`, el checklist de `criterio-de-trabajo.md`, `palabras-clave.md` y los últimos informes de `investigacion/radar/`.
+Traer los últimos cambios de la rama. Toda la investigación hecha hasta ahora está en este repo y hay que usarla:
+
+| Para qué | Dónde |
+|---|---|
+| En qué quedamos y qué decidió Martín | `ESTADO.md` |
+| Ofertas ordenadas y detalle de cada una | `investigacion/ranking.md` |
+| Cómo elegir | `notas/criterio-de-trabajo.md` y los `criterio.md` de cada mentor en `mentores/` |
+| Frases que sirven y las que no | `investigacion/palabras-clave.md` |
+| Lo ya visto por país | archivos `panorama-*.md`, `competencia-argentina.md` y `seguimiento.md` de `investigacion/` |
+| Dudas ya resueltas | `notas/dudas-resueltas.md` |
+| Rondas anteriores | `investigacion/radar/` |
+
+Leer completos los cuatro primeros. En el resto, buscar por nombre o ID de página antes de presentar una oferta como nueva: si ya figura, decir qué cambió. No leer transcripciones enteras.
 
 ## Primero: las ofertas que Martín está por testear
 Pedido por Martín el 02/01/2027. Va antes que buscar nuevas, con unas 10 a 15 búsquedas aparte. Si cambia el orden de testeos en `ESTADO.md`, actualizar esta tabla.
