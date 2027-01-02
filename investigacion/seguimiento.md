@@ -10,6 +10,19 @@ Total = anuncios que cargó Podio. Confirmar siempre en la página del anunciant
 | Estrela Guia (estrela-guia-taro, estrela-guia-tarot y tarotestrelaguia.com.br) | Brasil | México (hueco sin revisar) | Espiritualidad | 30/12/2026 | 49 (28+13+8) | 19 | 36 | Observación, prioridad | 3 landings del mismo nombre; la de dominio propio lleva 4 días. Falta ver la landing |
 | Sinais da Alma (inlead.digital/encontro-de-almas) | Brasil | México (hueco sin revisar) | Relaciones | 30/12/2026 | 9 | 6 | 9 | Observación | Muy joven, todo nuevo |
 
+## Búsqueda desde la nube, Biblioteca de Anuncios (02/01/2027, Brasil hacia México)
+14 frases. Vara: más de 40 anuncios con más de 7 días. **Ninguna la pasa.** Landing, producto, funnel y precio sin ver en todas. El conector muestra como máximo los 50 anuncios más nuevos.
+
+| Oferta | Activos | Con más de 7 días | México | Estado |
+|---|---|---|---|---|
+| [Nerva Vita, test gratis del nervio vago](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1118251468038987) | 31 | 21, el más viejo 17 días | "test nervio vago": 43 anuncios; se ven Academia Holística (WhatsApp) y Lucía Medina, sin confirmar si es la misma oferta | Amarilla, prioridad |
+| [Maria Clara, pilates rezando el rosario](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1471939919337785) | 23 | 2, el más viejo 9 días | "pilates rezando rosario": 0 | Amarilla, muy nueva. Mecanismo llamativo |
+| Dibujo del alma gemela: [Aurora Oliver](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1462758903592317) y [Valentina Miller](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1557289997458565) | 178 (92+86) | Sin medir: los vistos son del 01/01 | "dibujo de tu alma gemela": 257; Luna García y Fé e oração | Amarilla, ya está en México |
+| [Joana Prado, moldes de ropa para mascotas](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1118007591395725) | 12 | 12, el más viejo 33 días | 22 anuncios; 50 en Argentina | Roja por volumen, estable. Ya está en español |
+
+- Nerva Vita toca salud (ansiedad): ver la prioridad baja de salud según Bilbao.
+- Falta: abrir landings de las tres primeras y volver a medir el 09/01/2027.
+
 ## Señales repetidas
 - **Carta canalizada:** aparece en Argentina (13 anuncios) y en Brasil (3 vendedores: 7, 3 y 1 anuncios; el de 7 lleva 236 días).
 - **Retrato o encuentro del alma gemela:** en Brasil, retrato-amor (9 anuncios, 26 días), encontro-de-almas y celestetarot. Matías mostró una de este tipo en Argentina.

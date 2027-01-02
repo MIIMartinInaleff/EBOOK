@@ -35,3 +35,11 @@ Una palabra por búsqueda. Las marcadas con * salen del vivo de Matías; el rest
 | 30/12/2026 | ebook | Todos (sin filtro, a propósito) | Mala: 152 ofertas, ninguna candidata. Empresas que regalan ebooks (Splunk, Snowflake), Amazon Kindle y productos físicos. No repetir |
 | 30/12/2026 | tarô | Brasil | Buena: mucho digital de espiritualidad. Estrela Guia a observación |
 | 30/12/2026 | renda extra | Brasil | Mala: sobre todo empresas que buscan revendedoras (Natura, Boticário) y apps de reparto. Ninguna candidata. Probar frases tipo "faça e venda" (Matías nombra "make and sell" [1:21:59]) |
+| 02/01/2027 | desenho da alma gêmea | Brasil (nube) | Buena: 572 anuncios, muchos de la misma oferta |
+| 02/01/2027 | pilates na parede | Brasil (nube) | Buena: 2.036 anuncios, hay que revisar más que los primeros 25. Salió pilates con rosario |
+| 02/01/2027 | teste nervo vago ansiedade | Brasil (nube) | Buena: salió Nerva Vita |
+| 02/01/2027 | moldes prontos para imprimir faça e venda | Brasil (nube) | Regular: poco volumen, anuncios que duran |
+| 02/01/2027 | atividades para autismo imprimir; receitas de crochê PDF amigurumi | Brasil (nube) | Regular: muchos vendedores chicos |
+| 02/01/2027 | desinchar em 7 dias | Brasil (nube) | Regular: nutricionistas y productos físicos mezclados |
+| 02/01/2027 | reconquistar ex mensagens | Brasil (nube) | Mala: novelas de apps. No repetir |
+| 02/01/2027 | devocional bíblico acesso vitalício; faça o teste descubra seu tipo ansiedade; frases de adiestramiento, caligrafía e historias bíblicas | Brasil (nube) | Casi nada: frases demasiado largas. Usar 2 o 3 palabras |
