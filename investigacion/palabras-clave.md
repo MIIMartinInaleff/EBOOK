@@ -113,3 +113,11 @@ Una palabra por búsqueda. Las marcadas con * salen del vivo de Matías; el rest
 | 02/01/2027 | cut fold build; men over 50 workout plan pdf | EE. UU. (nube) | Malas: novelas y apps |
 | 02/01/2027 | dobla construye el mundo; recortá doblá armá | Argentina y México (nube) | Muy buenas para ver competencia de los kits de papel: 6, 7 y 136 (esta con apagados) |
 | 02/01/2027 | ritaglia piega costruisci; découpe plie construis; ausschneiden falten bauen | Italia, Francia y Alemania (nube) | Buenas: 64, 15 y 212, con apagados |
+| 02/01/2027 | ebook wife desire marriage husbands | EE. UU. (radar) | Muy buena y limpia: 16; salió la familia de Linda Harrison |
+| 02/01/2027 | fichas fotografía; acceso inmediato PDF imprimible; cerámica plantillas PDF | Argentina (radar) | Buenas: 59, 113 y 46 (esta con apagados) |
+| 02/01/2027 | kit terapeutas fichas imprimir; moldes artesanato PDF vender | Brasil (radar) | Buenas: 34 y 46; vendedores chicos |
+| 02/01/2027 | Lernkarten zum Ausdrucken | Alemania (radar) | Buena: 34, casi todo digital |
+| 02/01/2027 | printable PDF bundle instant download; activity book kids screen-free printable | EE. UU. (radar) | Regulares: 154 y 37; vendedores chicos |
+| 02/01/2027 | apostila PDF acesso imediato | Brasil (radar) | Mala: 682, concursos públicos |
+| 02/01/2027 | PDF Vorlagen sofort Download; Ausmalbilder PDF Kinder; E-Book Ehe Partnerschaft Anleitung | Alemania (radar) | Casi nada: 5, 4 y 0 |
+| 02/01/2027 | despierta su deseo; mujer imposible de olvidar; dulce obsesión; recuperar su deseo esposa | Argentina (radar) | Malas: novelas. No repetir; medir por página |
