@@ -9,6 +9,9 @@ Actualizado: 02/01/2027 (UTC). Leer al empezar un chat nuevo y actualizar al cer
 - Antes de gastar plata o activar algo, pedirle el ok.
 - **Prioriza la acción (02/01/2027):** juntar unas cuantas ofertas ahora y testear lo antes posible. Volver a medir una oferta es un control en paralelo, nunca un motivo para frenar.
 
+- **Cuadro principal: `investigacion/ranking.md`** (de mejor a peor, sale de / la llevaríamos a). Actualizarlo después de cada búsqueda.
+- Pidió bajar un poco el estándar (02/01/2027): propuesta A/B/C en ese archivo, falta su ok.
+
 ## Conexiones
 - Entorno: ECOM E. **Red abierta a cualquier página desde el 02/01/2027**, aprobado por Martín: no hace falta pedir permiso por landing. Algunas páginas bloquean robots igual (`www.fieltroemprendedor.online`): no saltearlo.
 - Claves probadas el 01/01/2027 (UTC), solo consultando saldo:

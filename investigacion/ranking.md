@@ -1,0 +1,44 @@
+# Ranking de ofertas, de mejor a peor
+
+Actualizado: 02/01/2027. Este es el cuadro principal: actualizarlo después de cada búsqueda. Orden y lecturas: interpretación de Claude.
+
+| # | Oferta | Sale de | La llevaríamos a | Anuncios activos (con +7 días) | Precio original | A favor | En contra |
+|---|---|---|---|---|---|---|---|
+| 1 | [Ebook para hombres: que ella vuelva a desearte](https://br.duoamora.com/) | Polonia | Argentina; México después | 97 en la [página de origen](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PL&view_all_page_id=882342864971828) (unos 47) | R$ 29,90 / 9,99 € en España | Primera que pasa el filtro de 40. Recién sale de Polonia | El dueño ya entró en AR y MX el 02/01 |
+| 2 | Cartas para parejas (O Jogo do Desejo) | Brasil | EE. UU. | 53 (8) | R$ 17 | En EE. UU. solo se vio 1 parecida, con 2 anuncios | Pocos anuncios viejos |
+| 3 | Páginas sensoriales de fieltro (Mejor Método) | México | EE. UU. | 31 con +7 días, medición anterior | USD 5 | Renta extra, landing vista | No llega a 40 |
+| 4 | Pack de diseños para láser | Brasil | Croacia o Chequia | 127 (unos 20), medición anterior | R$ 29,90 | Nadie visto en idioma local | Países chicos |
+| 5 | Pilates con rosario | Brasil | Italia | 38 (2), medición anterior | Sin ver | Idea distinta, fe | Muy nueva |
+| 6 | Recetario de shots para hombres | Brasil (gratis) | Argentina | No se vio a nadie vendiéndolo con anuncios activos | Parecido: USD 9,99 | Martín ve floja a la competencia | Dos vendedores parecidos, apagados |
+
+## Detalle de la n.º 1: Duo Amora
+- "Desperte o Desejo Dela" / "Despierta su deseo". Ebook para hombres cuya mujer dejó de desearlos. Página de venta larga, sin video ni quiz, garantía de 90 días y un bono. Italia y Alemania: 14,99 €.
+- Origen: Namiętna Bliskość (882342864971828, Polonia): 97 activos. Los 50 más nuevos arrancaron desde el 26/12; quedan 47 más viejos, los vistos desde fines de noviembre.
+- Expansión: Daniel Valent (683925924793275), 212 activos en italiano, alemán, checo, húngaro, rumano, búlgaro y portugués de Portugal. Viktor Marin (110574228361996), 118 activos y 0 apagados, en español, portugués, neerlandés, sueco y lenguas balcánicas. Los 50 vistos de cada una son de los últimos 2 días.
+- Destinos, todos los estados: Argentina 29 anuncios, México 26, EE. UU. 4 (ninguno de los 3 vistos en inglés). En los vistos de Argentina y México, todo del 02/01.
+- En inglés hay otros: Olivia Brooks (1025174474013379), 301 activos, "restore her attraction"; Gavin Prescott y Jennifer Hayes, plan personalizado. Ocupado.
+- Ángulo propio sugerido: escrito en rioplatense, precio en pesos. El original llega con español de España.
+- Falta: confirmar los 47, ver checkout y upsells, y mirar si sus anuncios de Argentina siguen prendidos en unos días.
+
+## Landings que pasó Martín (02/01/2027)
+| Página | Qué vende | Resultado |
+|---|---|---|
+| Viktor Marin | Ebook Duo Amora | Sube al n.º 1 |
+| [Vida, Salud y Nutricion](https://click-sun.com/50-recetas-poderosas-para-proteger-y-fortalecer-tu-prostata/) | 50 recetas para la próstata, USD 9,99, Hotmart, 5 bonos | 24 anuncios, todos apagados |
+| [Isabel Navarro](https://sesiones-profundas.netlify.app/) | 1.500 metáforas ilustradas para terapeutas, USD 9,90, 3 bonos. Los anuncios vistos hablan de herramientas somáticas | 61 activos, todos viejos, pero ya hay vendedores en EE. UU., Italia, Francia y Alemania. Baja |
+| [El juego del deseo](https://eljuegodeldeseo.com/) | Cartas, ARS 19.990 digital y 49.990 físico, 3 bonos, Shopify | Referencia para las cartas |
+| [La Buena Vida](https://la-buena-vida.impultienda.ar/) | Sin ver: bloquea robots | Pedir capturas a Martín si interesa |
+| Vitta & Equilíbrio | Recetas gratis también desde el celular | Sin venta a la vista |
+| jdprodutosdigitais | Contenido no disponible | Descartada |
+
+- **Dr. Jorge Zambrone** (1103364302860141): recetas caseras y "guía de 14 días para hombres de 50+" en Argentina; 245 anuncios, todos apagados. No se sabe si no vendió o si lo frenó otra cosa.
+
+## Estándar más flexible (propuesta, falta el ok de Martín)
+La regla del segundo cerebro sigue siendo más de 40 anuncios con más de 7 días. Martín ve que muy pocas llegan y pidió bajarla un poco.
+- **A:** pasa los 40. Va primero.
+- **B:** 20 o más activos, alguno con más de 7 días, landing con precio vista y menos de 3 competidores fuertes en destino. Se testea con el presupuesto mínimo.
+- **C:** no llega a B, o nadie visto vendiéndolo. Solo observar.
+
+## Otras vistas en la búsqueda (sin medir antigüedad)
+- México: Lectoescritura ya (1294940880380557), 130 activos, "recíbelo gratis"; El Hilo de la Biblia (893298827199093), noche de juegos para parejas cristianas; CieloStore (613509851854598), cartas para parejas.
+- Dra. Sofia Almeida (1224368347433713): 414 activos en español e italiano, recuperar a la pareja. Producto sin ver.
