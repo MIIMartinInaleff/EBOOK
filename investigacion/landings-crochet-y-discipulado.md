@@ -28,7 +28,7 @@ Link: https://discipulado-uno-a-uno.netlify.app/
 | Qué es | Guía en PDF, 12 módulos, 200+ páginas, para pastores y líderes que forman nuevos creyentes |
 | Funnel | TSL larga sin video, con testimonios (los mismos 4, repetidos) |
 | Precio | USD 97 tachado, a USD 7,90. 7 bonos. Garantía de 30 días. Hotmart, Utmify |
-| Anuncios | 50 activos con la palabra "discipulado": **37 con más de 7 días**, el más viejo del 12/11/2026. Muy cerca de 40; los que no nombran la palabra no entran en la cuenta |
+| Anuncios | 50 activos con la palabra "discipulado": **37 con más de 7 días**, el más viejo del 11/11/2026. Muy cerca de 40; los que no nombran la palabra no entran en la cuenta |
 
 Otros países:
 | Mercado | Qué hay |
