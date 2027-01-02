@@ -37,6 +37,7 @@ Actualizado: 02/01/2027 (UTC). Leer al empezar un chat nuevo y actualizar al cer
    - Volver a medir el 09/01/2027, pasado Reyes: Brevettro, Katie McDow, Aztheca Store, Bafle Pro, Mejor Método, Mariana Duarte, Maria dos Milagres, Quadros de Retalhos, Earl.hutchins y Segredo da Sobra Lucrativa.
    - Vistas el 02/01/2027: el belén a crochet (Katie McDow) y Discipulado Uno a Uno (Saber Cristão, ocupado en inglés). Ver `investigacion/landings-crochet-y-discipulado.md`.
    - **Elegida por Martín (02/01/2027): cartas para parejas, Brasil → EE. UU.**, ángulo "noche de cita". Después, su idea: armar un ebook pago con recetas de shots para hombres y venderlo en un país donde no esté (Italia o Francia, por confirmar). Recetas y textos propios, no copiados.
+   - **Argentina a fondo (02/01/2027):** nadie visto vendiendo los shots; Martín propone traerlos acá. Nervio vago, fuerte en Argentina pero ocupado en los países mirados. Quiere llegar a 4 testeos por semana: cartas y shots elegidas; faltan 2. Ver `investigacion/panorama-argentina.md`.
    - **Landings vistas el 02/01/2027:** 11 páginas en `investigacion/landings-02-01-2027.md`. Siguen: cartas para parejas (Brasil → EE. UU.), pilates con rosario (Brasil → Italia) y ositos de recuerdo. Bajan: bolsos para EE. UU., oración, Doutor Nature, Lucia Cimenes y turco. Faltan: la Biblia a crochet y la página que vende los shots.
 3. Procesar los archivos de Podio que pase. Volver a medir Estrela Guia: faltan 40 anuncios con más de 7 días.
 4. Armar la carpeta de la oferta elegida en `Mis Ofertas`.

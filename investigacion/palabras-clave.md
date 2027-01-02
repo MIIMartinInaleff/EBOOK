@@ -100,3 +100,8 @@ Una palabra por búsqueda. Las marcadas con * salen del vivo de Matías; el rest
 | 02/01/2027 | testosteron; potencija; krojevi šivanje; lasersko graviranje | Croacia y vecinos (nube) | 64, 1, 27 y 22. Usar una sola palabra |
 | 02/01/2027 | táska szabásminta; πατρόν τσάντες; чанти кройки | Hungría, Grecia y Bulgaria (nube) | 172, 100 y 67: bolsos ocupado |
 | 02/01/2027 | laser cut files bundle; fichiers découpe laser; Laser Dateien Vorlagen | EE. UU., Francia y Alemania (nube) | 63, 390 y 126: láser ocupado |
+| 02/01/2027 | nervio vago; actividades adultos mayores memoria PDF; crochet patrones PDF; cápsulas de té emprender; cartas para parejas digital | Argentina (nube) | Buenas: 299, 27, 164, 20 y 48 |
+| 02/01/2027 | shot vitalidad masculina; shots naturales hombres; recetas vigor masculino; receta casera erección | Argentina (nube) | 0, 2, 8 y 0: no se vio el recetario de shots |
+| 02/01/2027 | recuperar a tu ex; cápsulas de té; berrinches; aprender a leer PDF | Argentina (nube) | Malas: novelas y ruido. No repetir |
+| 02/01/2027 | Vagusnerv Karten; nerw błędny karty; nervus vagus kaarten; bloudivý nerv; nervul vag | Alemania, Polonia, Holanda, Chequia y Rumania (nube) | 139, 89, 36, 697 y 16: nervio vago ocupado |
+| 02/01/2027 | activités seniors mémoire; Aktivitäten für Senioren; seniors memory activities printable; idosos memória atividades | Francia, Alemania, EE. UU. y Brasil (nube) | Buenas: 858, 4.294 (con ruido), 11 y 300 |

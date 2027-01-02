@@ -68,6 +68,11 @@ Seguirlo siempre que Martín pida buscar productos.
 - **Error del 02/01/2027:** Claude dijo que nadie vendía La Biblia a crochet en EE. UU. y le faltaban los pasos 4 y 5.
 - **El conector busca por texto** y devuelve página, título y fechas. No muestra imagen ni video: eso lo ve Martín en la Biblioteca.
 
+### Página gratis con muchos anuncios (02/01/2027)
+- Muchos anuncios a una página sin precio prueban que alguien paga por las visitas, no que la gente compre. Puede ser una fachada o juntar público.
+- Antes de armar un producto propio desde ahí: buscar quién lo vende de verdad. Si no aparece nadie, testear chico. Es interpretación de Claude, no lo dijo un mentor.
+- Mirar siempre si la oferta fuerte ya se copió en otros idiomas: el nervio vago pasaba el filtro en Argentina y estaba ocupado en 8 países más.
+
 ### Huecos en países chicos (02/01/2027, Biblioteca de Anuncios)
 - Hueco, según Martín: un lugar donde la gente tiene el problema y nadie vende la solución.
 - Señal buena: hay anuncios del problema (suplementos, clínicas, talleres) y ninguno del ebook.
