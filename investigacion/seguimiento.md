@@ -39,7 +39,7 @@ Total = anuncios que cargó Podio. Confirmar siempre en la página del anunciant
 - Tai chi: 1.267 anuncios, con apps grandes y promesa de transformar el cuerpo. No seguir.
 
 ### Tercera tanda (02/01/2027, unas 38 frases en Brasil)
-Todo en `investigacion/panorama-brasil.md`. La mejor: planos de cajas de sonido en MDF (Brevettro, 70 activos). Queda en amarilla fuerte: muchos anuncios tienen impresiones bajas. Detalle en `investigacion/oferta-cajas-de-sonido.md`.
+Todo en `investigacion/panorama-brasil.md`. La mejor: planos de cajas de sonido en MDF (Brevettro, 70 activos). Verde: 43 con más de 7 días. Reserva: muchos anuncios tienen impresiones bajas (Matías). Detalle en `investigacion/oferta-cajas-de-sonido.md`.
 
 ## Señales repetidas
 - **Carta canalizada:** aparece en Argentina (13 anuncios) y en Brasil (3 vendedores: 7, 3 y 1 anuncios; el de 7 lleva 236 días).

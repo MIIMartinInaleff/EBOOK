@@ -3,17 +3,31 @@
 Mercado de origen: Brasil. Destino pensado: México. Visto el 02/01/2027.
 Landing: https://caixas-acusticas.vercel.app/ (leída completa). [Anuncios](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=110250467992426).
 
-## Estado: amarilla fuerte (antes la habíamos puesto verde estimada)
-Captura de Martín, filtro Brasil y activos, 70 resultados, 36 tarjetas a la vista:
-- **18 tarjetas sin aviso** de impresiones bajas; 14 de esas tienen más de 7 días (11, 12, 21 y 22 de diciembre).
-- **Las otras 18 dicen "Número de impresiones bajo"** (menos de 1.000). Las que siguen abajo no se vieron; la lista parece ordenada por impresiones, así que probablemente también.
-- El anuncio más viejo a la vista es del 11/12/2026.
-- Matías descarta ofertas con muchos anuncios y solo un par con impresiones reales [1:15:15]. Acá son 18, no un par, pero tampoco 40.
+## Estado: verde por la regla del segundo cerebro, con una reserva de Matías
+**Segundo cerebro** (`claude/skills/cazar/SKILL.md`, paso 2): más de 40 activos con más de 7 días. La cuenta es total menos nuevos: 70 - 27 = **43. Pasa.** Las impresiones no entran en ese filtro; se usan después, para elegir qué anuncios modelar (descarta los de menos de 100).
+
+**Matías** sí las mira para juzgar la oferta: "te puede encontrar alguien con 50 anuncios, pero si te das cuenta tiene dos anuncios ganadores porque el resto tiene número de impresiones bajo" [1:15:15]. **Contradicción entre fuentes.**
+
+**Martín** (02/01/2027): las impresiones bajas no tienen nada que ver. Coincide con el filtro del segundo cerebro.
+
+Captura de Martín (Brasil, activos): de 36 tarjetas a la vista, 18 sin aviso de impresiones bajas, 14 de ellas con más de 7 días. Son las que hay que modelar. El anuncio más viejo a la vista es del 11/12/2026.
 
 ## Funnel
 Anuncio → landing de texto (TSL, sin video ni quiz) → checkout de **Hotmart**. Vercel es solo donde está alojada la página. Mide con Utmify y un rastreador propio.
 - Al salir aparece un cartel con 50% de descuento: R$ 9,95, con otro link de Hotmart.
-- **Sin ver:** order bumps, upsells y lo que pasa después de pagar.
+- **Sin ver:** lo que pasa después de pagar (upsells, OTO).
+
+### Checkout y order bumps (captura de Martín, 02/01/2027)
+Van dentro del checkout, antes de pagar. Visto desde Argentina, el principal figura a $ 6.687 más tarifas.
+
+| Order bump | Precio | Gancho (traducido) |
+|---|---|---|
+| Caja de lujo: 50 proyectos de torres y estante (la imagen dice 70) | R$ 9,90 | "Se acaba la vergüenza de recibir visitas con una caja fea" |
+| Grave Pancadão: 80 proyectos para auto | R$ 9,90 | "Dame el grave que revienta vidrios" |
+| Iglesia y escenario: 60 proyectos | R$ 9,90 | "Y el pastor deja de decir que suena apagado" |
+| Combo de los 3 | R$ 19,90 | "Separados salen R$ 29,70" |
+
+Ticket con el combo: 19,90 + 19,90 = **R$ 39,80**, el doble del principal.
 
 ## Oferta
 | Parte | Qué dice |
@@ -39,6 +53,6 @@ Videos de taller e imágenes verticales. Ganchos (traducidos): "Elegí el proyec
 - La captura en español es una traducción del navegador; la página original está en portugués.
 
 ## Falta
-1. Ver el checkout y los bumps.
+1. Saber qué ofrece después de pagar.
 2. Definir el precio para México.
-3. Volver a medir el 09/01/2027, contando solo los anuncios sin "impresiones bajas".
+3. Volver a medir el 09/01/2027: total menos nuevos, y cuántos siguen sin aviso de impresiones bajas.
