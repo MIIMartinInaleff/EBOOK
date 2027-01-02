@@ -81,3 +81,7 @@ La regla del segundo cerebro sigue siendo más de 40 anuncios con más de 7 día
 
 - Búsqueda no exhaustiva. Dr. Claire Bennett (owered.me) parece una app; su landing bloquea la visita.
 - Riesgo: los anuncios se apoyan en la cara de Felipe Alves. Bilbao dice evitar marcas personales. Se toma el ángulo y la estructura, no su nombre, cara ni testimonios.
+- **Confirmado por Martín (02/01/2027):** es marca personal; la mayoría de los anuncios son UGC de él hablando, respondiendo y matando objeciones. Idea de Martín: replicar los videos con un avatar propio.
+- Según el segundo cerebro, una cara real baja la oferta a nivel B (`claude/skills/cazar/SKILL.md`) y Nivel A es sin cara "intransferible" (`clonacion-integral/references/01`). `feedback-ofertas-a-modelar.md` pide descartar marcas personales. Queda segunda por volumen y hueco, pero es B (lectura de Claude).
+- Avatar propio: permitido, con la misma cara en todo el mercado (`RAYO_X/doctrina/09_RAYO_X.md` §9). El guion conserva estructura, ideas y orden, y se reescribe como habla el público de destino; la traducción literal le falló. Anuncios cortos por ApiMart, VSL por HeyGen Avatar III, una sola voz por video (`edicion-ads-sin-sfx.md`, `vsl-heygen-avatar-iii.md`).
+- Límites (Claude): que el avatar no se parezca a Felipe Alves, no use su nombre, trayectoria ni testimonios.
