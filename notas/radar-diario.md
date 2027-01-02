@@ -5,6 +5,23 @@ Pedido por Martín el 02/01/2027. Tarea programada todos los días a las 11:38 d
 ## Antes de empezar
 Traer los últimos cambios de la rama. Mirar `ranking.md`, el checklist de `criterio-de-trabajo.md`, `palabras-clave.md` y los últimos informes de `investigacion/radar/`.
 
+## Primero: las ofertas que Martín está por testear
+Pedido por Martín el 02/01/2027. Va antes que buscar nuevas, con unas 10 a 15 búsquedas aparte. Si cambia el orden de testeos en `ESTADO.md`, actualizar esta tabla.
+
+| Oferta | Destino | Páginas a medir | Competencia en destino |
+|---|---|---|---|
+| 1. Hombres, "que ella vuelva a desearte" (Duo Amora) | Argentina | 882342864971828 (Polonia), 683925924793275 (Italia, Alemania y otros), 110574228361996 (español, Argentina) | El Código Reconecta 1428364193700686, Olivia Brooks 1025174474013379 |
+| 2. Mujeres, "que no te olvide" (Fe Alves, Doce Obsessão) | Argentina | 105784057830847 (Brasil; contar solo Doce Obsessão) | Muses 1359339323929531, Clave del Amor 1515855591612509, Dra. Valeria Montiel 1464180836772289, Reconquista Silenciosa 1488532781017754 (México) |
+| 3. Kits de papel (en observación) | Argentina | 951049288098785 (EE. UU.) | Mundo pequeños 1527276250469328, EducaFácil 1565214226672784, Consultor Digital 1094521403740396 |
+
+Para cada una, contestar:
+1. **¿Cómo va?** Activos y cuántos con más de 7 días, comparado con la última medición.
+2. **¿Se está yendo a otros países?** Dónde tiene anuncios el dueño y dónde aparecieron copias.
+3. **¿Alguien la está trayendo a Argentina?** El dueño o un competidor nuevo: buscar por página y por 2 o 3 frases en español, con activos y apagados.
+
+Cerrar con una lectura: 🟢 sigue bien, 🟡 atención, 🔴 cambió algo importante. Un 🔴 va arriba de todo en el mensaje. Es información para Martín, no un motivo para frenar el testeo.
+Si la antigüedad no se puede calcular con lo que muestra el conector, decir "sin medir".
+
 ## Ronda
 1. **Fijos todos los días:** Argentina, Brasil y EE. UU.
 2. **Rotativo:** lunes México, martes Reino Unido, miércoles España, jueves Italia, viernes Francia, sábado Alemania, domingo Colombia.
@@ -20,6 +37,8 @@ Traer los últimos cambios de la rama. Mirar `ranking.md`, el checklist de `crit
 Un archivo por día, `investigacion/radar/AAAA-MM-DD.md`. Sumar frases a `palabras-clave.md` y tocar `ranking.md` solo si algo lo merece. Commit y push a la rama de trabajo.
 
 ## Mensaje a Martín
+- **Primero, un cuadro de sus testeos:** oferta, cómo va, otros países, movimiento en Argentina y semáforo.
+- Después, las ofertas nuevas:
 - Máximo 3 ofertas, de mejor a peor: oferta con link, sale de, la llevaríamos a, anuncios activos (con +7 días) y por qué.
 - Una línea con lo que subió o bajó, y qué landing tiene que pasar.
 - Si no hay nada bueno, decirlo en una línea, sin rellenar.
