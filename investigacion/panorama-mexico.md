@@ -42,9 +42,9 @@ No llegan por total: Clara Editorial 36, Lúcia Prado 36 (moldes del Niño Dios)
 | País | Qué hay |
 |---|---|
 | México | Un segundo vendedor: Create True Life (1262073180329975), "101 Patrones de la Biblia a Crochet", 3 anuncios vistos desde el 29/12 |
-| EE. UU. | "bible characters crochet": 0. "bible amigurumi": 21, ninguno es lo mismo. Create True Life vende ahí fundas de Biblia a crochet |
+| EE. UU. | **En español ya está:** Katie McDow tiene ahí 57 activos con la palabra "crochet". **En inglés:** Create True Life probó "Bible Stories to Tell with Your Hands" con 3 anuncios el 29/12/2026 y hoy no están activos; esa página prueba muchos productos con pocos anuncios, así que es una señal débil. Hoy, ningún vendedor activo visto en inglés con lo mismo. Pesebres a crochet: hay varios (Littlecraft, Crochetmepdf, Digital Shop) |
 | Italia | 161 con "bibbia uncinetto"; en los 25 más nuevos, patrones generales y ninguno bíblico |
-| Brasil | 696 con ruido; en los 24 más nuevos, fundas de Biblia y crochê católico, nada igual |
+| Brasil | No está escalada en lo visto, pero sí probada. Amis Croche "Bíblia em Linhas Evangelhos" (12/11/2026, hoy 6 activos de su catálogo, ninguno de ese título); Croche "Biblicamente" (26/10/2026, 0 activos); Feito com Fé (23/10/2026, 0 activos, producto sin confirmar). Katie McDow no la corre ahí |
 
 - **A favor:** manualidad, sin cara, PDF, y encaja con el plan de Martín para el segundo testeo (Latam a inglés).
 - **En contra:** parte del empuje es navideño ("nacimiento": 59 anuncios; "Biblia": 50, con 12 viejos). Hay que ver si se sostiene después de Reyes. Son 101 patrones que hay que producir y que tienen que funcionar.

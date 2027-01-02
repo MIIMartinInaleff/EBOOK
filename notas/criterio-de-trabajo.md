@@ -41,6 +41,19 @@ Antes de inventarlo, mirar qué ofrece la competencia después de pagar. Fuente:
 - **Separar lo estacional:** en fechas fuertes, medir aparte los anuncios de temporada.
 - Un 0 en una frase no prueba que no haya competencia: probar varias, con las palabras de ese país.
 
+## Checklist para cada búsqueda de producto
+Seguirlo siempre que Martín pida buscar productos.
+1. **Origen:** medir por página. Total menos los nuevos de la última semana, y que pase 40.
+2. **Es una sola oferta:** separar los productos distintos y lo estacional.
+3. **Destino, activos:** varias frases en el idioma del país. Quién la vende y desde cuándo.
+4. **Destino, apagados:** quién la probó y dejó. Es una señal, no una prueba: puede haber fallado la ejecución.
+5. **El vendedor original:** mirar si ya anuncia en el país destino, también en otro idioma.
+6. **Landing y checkout:** Claude pasa el link de la Biblioteca y Martín trae la landing.
+7. Recién ahí recomendar. Si falta un paso, decir "candidata", no "recomendada".
+
+- **Error del 02/01/2027:** Claude dijo que nadie vendía La Biblia a crochet en EE. UU. y le faltaban los pasos 4 y 5.
+- **El conector busca por texto** y devuelve página, título y fechas. No muestra imagen ni video: eso lo ve Martín en la Biblioteca.
+
 ## 5. Cómo trabajamos
 1. Claude busca en Brasil con muchas frases de 2 o 3 palabras.
 2. Cruza con México a fondo. Si ya está escalada ahí, mira Europa.

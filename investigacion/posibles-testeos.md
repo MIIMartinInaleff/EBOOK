@@ -8,7 +8,7 @@ Ofertas elegidas para testear. Las que todavía se están mirando van en `seguim
 |---|---|---|---|---|---|
 | **Planos de cajas de sonido en MDF** (modelo: Brevettro, Brasil) | Manualidades / ingresos extra | México (a revisar) | 0 activos, pero 3 la probaron y la apagaron | Por definir | **Elegida el 02/01/2027, destino en duda.** Ver `panorama-mexico.md` y `oferta-cajas-de-sonido.md` |
 | Moldes de neceseres y bolsos (modelo: Fiz Bem, Brasil) | Manualidades / costura | México | Más de 10 | Por definir | Plan B caído para México: muy trabajado |
-| La Biblia a crochet, 101 patrones (modelo: Katie McDow, México) | Manualidades / fe | Inglés (EE. UU.) | Ninguno visto | Por definir | Candidata para el segundo testeo. Falta confirmar 40 con más de 7 días y ver la landing |
+| La Biblia a crochet, 101 patrones (modelo: Katie McDow, México) | Manualidades / fe | Inglés (EE. UU.) | 0 activos en inglés; 1 la probó y la apagó; en español ya corre ahí | Por definir | Candidata para el segundo testeo. Falta confirmar 40 con más de 7 días y ver la landing |
 | Abuela Zaira (mazoabuelagitana) | Espiritualidad | Por definir (no Argentina como destino final) | Por revisar | Por definir | Elegida, sin lanzar |
 
 ## Antes de lanzar

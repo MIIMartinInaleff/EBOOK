@@ -18,6 +18,7 @@ Repo para guardar clases de mentores y desarrollar criterio en la venta de ebook
 Empezar por `ESTADO.md` (en qué quedamos) y `README.md`: tiene el índice y el filtro rápido. Abrir solo el archivo necesario y no leer transcripciones enteras.
 
 - Antes de evaluar una oferta, leer `notas/criterio-de-trabajo.md` y sumar ahí lo nuevo que se aprenda, con su fuente.
+- Si pide buscar productos, seguir el checklist de `notas/criterio-de-trabajo.md` y guardar lo aprendido.
 - Exportaciones de Podio: procesarlas con `herramientas/podio.py` y actualizar `investigacion/seguimiento.md`.
 - Anotar siempre el mercado (país filtrado) de cada investigación y de cada oferta. Si el usuario no lo dice, preguntarlo.
 - Un solo criterio acumulado por mentor: `mentores/<nombre>/criterio.md`. Sumar ahí lo nuevo con su fuente, sin mezclar mentores. Transcripciones en `mentores/<nombre>/<fecha-tema>/transcripcion.md`.
