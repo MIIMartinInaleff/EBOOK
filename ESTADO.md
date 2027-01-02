@@ -11,6 +11,7 @@ Actualizado: 02/01/2027 (UTC). Leer al empezar un chat nuevo y actualizar al cer
 - **Prioriza la acción (02/01/2027):** juntar unas cuantas ofertas ahora y testear lo antes posible. Volver a medir una oferta es un control en paralelo, nunca un motivo para frenar.
 
 - **Decidido por Martín (02/01/2027), orden de testeos:** 1) ebook para hombres (Duo Amora) en Argentina; 2) Fe Alves (Doce Obsessão), con avatar propio. Martín da el siguiente paso: no producir nada antes.
+- **EE. UU. y Reino Unido (02/01/2027):** mejor candidata, kits de papel para armar el mundo (MasterArt Digital), de EE. UU. a Argentina. Falta ver la landing. Ver `investigacion/panorama-eeuu-reino-unido.md`.
 - **Cuadro principal: `investigacion/ranking.md`** (de mejor a peor, sale de / la llevaríamos a). Actualizarlo después de cada búsqueda.
 - Pidió bajar un poco el estándar (02/01/2027): propuesta A/B/C en ese archivo, falta su ok.
 

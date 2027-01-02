@@ -31,6 +31,7 @@
 | **Criterio de trabajo: lo aprendido del segundo cerebro y entre Martín y Claude** | `notas/criterio-de-trabajo.md` |
 | **Dudas resueltas y pendientes, con su fuente** | `notas/dudas-resueltas.md` |
 | Estructura de un VSL, minuto a minuto | `notas/estructura-vsl.md` |
+| Panorama EE. UU. y Reino Unido: kits de papel y otras candidatas | `investigacion/panorama-eeuu-reino-unido.md` |
 | Competencia en Argentina: hombres y Fe Alves | `investigacion/competencia-argentina.md` |
 | Ideas y patrones de nombres para la tienda | `notas/nombres-de-tiendas.md` |
 | Notas propias de testeo y escalado | `notas/testeo-y-escalado.md` |

@@ -6,11 +6,12 @@ Actualizado: 02/01/2027. Este es el cuadro principal: actualizarlo después de c
 |---|---|---|---|---|---|---|---|
 | 1 | [Ebook para hombres: que ella vuelva a desearte](https://br.duoamora.com/) | Polonia | Argentina (en pesos, con Mercado Pago) y EE. UU. (en inglés); México después | 97 en la [página de origen](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PL&view_all_page_id=882342864971828) (unos 47) | R$ 29,90 / 9,99 € en España | Primera que pasa el filtro de 40. Recién sale de Polonia | El dueño ya corre en AR y MX desde el 02/01, en euros |
 | 2 | [Ebook para mujeres: que no te olvide (Doce Obsessão)](https://doceobsessao.com.br/pv2/) | Brasil | Argentina; Italia como segunda opción | 201 en la búsqueda del título, incluye combos (unos 150) | R$ 39,90 | Pasa el filtro de sobra; anuncio activo desde agosto. En Argentina no se vio otro ebook igual | Marca personal (Felipe Alves): hay que hacerla sin cara. Muses compite con suscripción |
-| 3 | Cartas para parejas (O Jogo do Desejo) | Brasil | EE. UU. | 53 (8) | R$ 17 | En EE. UU. solo se vio 1 parecida, con 2 anuncios | Pocos anuncios viejos |
-| 4 | Páginas sensoriales de fieltro (Mejor Método) | México | EE. UU. | 31 con +7 días, medición anterior | USD 5 | Renta extra, landing vista | No llega a 40 |
-| 5 | Pack de diseños para láser | Brasil | Croacia o Chequia | 127 (unos 20), medición anterior | R$ 29,90 | Nadie visto en idioma local | Países chicos |
-| 6 | Pilates con rosario | Brasil | Italia | 38 (2), medición anterior | Sin ver | Idea distinta, fe | Muy nueva |
-| 7 | Recetario de shots para hombres | Brasil (gratis) | Argentina | No se vio a nadie vendiéndolo con anuncios activos | Parecido: USD 9,99 | Martín ve floja a la competencia | Dos vendedores parecidos, apagados |
+| 3 | Kits de papel para armar el mundo (MasterArt Digital). [Detalle](panorama-eeuu-reino-unido.md) | EE. UU. | Argentina | 106 (74) | Sin ver | Pasa el filtro de sobra, un solo producto, nicho infantil. En Argentina, 2 vendedores con 6 anuncios | Candidata: falta ver landing, precio y checkout. El modelo ya está en Europa |
+| 4 | Cartas para parejas (O Jogo do Desejo) | Brasil | EE. UU. | 53 (8) | R$ 17 | En EE. UU. solo se vio 1 parecida, con 2 anuncios | Pocos anuncios viejos |
+| 5 | Páginas sensoriales de fieltro (Mejor Método) | México | EE. UU. | 31 con +7 días, medición anterior | USD 5 | Renta extra, landing vista | No llega a 40 |
+| 6 | Pack de diseños para láser | Brasil | Croacia o Chequia | 127 (unos 20), medición anterior | R$ 29,90 | Nadie visto en idioma local | Países chicos |
+| 7 | Pilates con rosario | Brasil | Italia | 38 (2), medición anterior | Sin ver | Idea distinta, fe | Muy nueva |
+| 8 | Recetario de shots para hombres | Brasil (gratis) | Argentina | No se vio a nadie vendiéndolo con anuncios activos | Parecido: USD 9,99 | Martín ve floja a la competencia | Dos vendedores parecidos, apagados |
 
 ## Detalle de la n.º 1: Duo Amora
 - "Desperte o Desejo Dela" / "Despierta su deseo". Ebook para hombres cuya mujer dejó de desearlos. Página de venta larga, sin video ni quiz, garantía de 90 días y un bono. Italia y Alemania: 14,99 €.

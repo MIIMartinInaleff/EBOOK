@@ -105,3 +105,11 @@ Una palabra por búsqueda. Las marcadas con * salen del vivo de Matías; el rest
 | 02/01/2027 | recuperar a tu ex; cápsulas de té; berrinches; aprender a leer PDF | Argentina (nube) | Malas: novelas y ruido. No repetir |
 | 02/01/2027 | Vagusnerv Karten; nerw błędny karty; nervus vagus kaarten; bloudivý nerv; nervul vag | Alemania, Polonia, Holanda, Chequia y Rumania (nube) | 139, 89, 36, 697 y 16: nervio vago ocupado |
 | 02/01/2027 | activités seniors mémoire; Aktivitäten für Senioren; seniors memory activities printable; idosos memória atividades | Francia, Alemania, EE. UU. y Brasil (nube) | Buenas: 858, 4.294 (con ruido), 11 y 300 |
+| 02/01/2027 | printable kids activities instant download; kids life skills printable | EE. UU. (nube) | Muy buenas: 178 y 203; salieron MasterArt Digital, Sarah Miller y BrightSteps |
+| 02/01/2027 | ADHD kids printable; bible study printable instant download; printable pdf bundle lifetime access | EE. UU. (nube) | Buenas y limpias: 31, 19 y 33 |
+| 02/01/2027 | digital book instant access £; instant download ebook; 120 maps | Reino Unido (nube) | 1.043, 357 y 1.088; dominan los "120 mapas" |
+| 02/01/2027 | marriage workbook couples printable; shadow work workbook; ebook bonuses 60-day money back guarantee | EE. UU. (nube) | Regulares: 13, 31 y 25 |
+| 02/01/2027 | patterns pdf bundle sell craft; side hustle digital guide templates; divorce workbook; seniors exercise plan pdf download | EE. UU. y Reino Unido (nube) | Malas: de 0 a 2 |
+| 02/01/2027 | cut fold build; men over 50 workout plan pdf | EE. UU. (nube) | Malas: novelas y apps |
+| 02/01/2027 | dobla construye el mundo; recortá doblá armá | Argentina y México (nube) | Muy buenas para ver competencia de los kits de papel: 6, 7 y 136 (esta con apagados) |
+| 02/01/2027 | ritaglia piega costruisci; découpe plie construis; ausschneiden falten bauen | Italia, Francia y Alemania (nube) | Buenas: 64, 15 y 212, con apagados |

@@ -103,3 +103,6 @@ Seguirlo siempre que Martín pida buscar productos.
 - Martín: en Argentina la gente ve euros y no compra; con Mercado Pago directo hay menos fricción.
 - **Respaldado por el segundo cerebro:** Argentina siempre en tienda separada, en pesos y con Mercado Pago; nunca cobrar en dólares con tarjeta internacional (`clonacion-integral/references/01-caza-rayox-y-arbitraje.md` §5). "Un país sin su medio local no compra aunque tu checkout funcione" (`09_RAYO_X.md` §11.2).
 - Otros países según esa misma tabla: Brasil con Pix; Polonia con BLIK; México y EE. UU. con Whop o Stripe. Los precios de ahí no se usan: pueden estar viejos.
+
+## Abrir la landing antes de contar (02/01/2027)
+Fuente: investigación propia en EE. UU., no de un mentor. Una familia de páginas de perros con 179 activos parecía vender guías por raza y vendía un producto físico. Confirmar primero que sea digital.
