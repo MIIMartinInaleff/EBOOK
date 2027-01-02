@@ -19,9 +19,14 @@ Actualizado: 02/01/2027 (UTC). Leer al empezar un chat nuevo y actualizar al cer
 - Búsqueda nocturna: Martín la quiere; falta programarla con su ok.
 - Impultienda: falta conectarla.
 
+## Plan de testeos (lo definió Martín)
+- Primer testeo: en español, oferta de Brasil llevada a México.
+- Segundo testeo: de un mercado latinoamericano a uno en inglés.
+- Ruta de búsqueda: Brasil, después México a fondo; si en México ya está escalada, mirar Europa (Italia y otros).
+
 ## Próximos pasos
 1. Cargar saldo en ApiMart (lo decide Martín) y volver a probar. Kie ya se puede usar.
-2. Búsqueda en Brasil: un nicho y 60 a 100 frases específicas (promesa, plazo, mecanismo, formato). Sugerido: relaciones (alma gemela). Priorizar quiz + VSL, quiz o VSL. Van 27 frases desde la nube, ninguna verde confirmada (ver `investigacion/seguimiento.md`). Falta ver las landings de Nerva Vita, Pilates con rosario y Clube do Idioma, y volver a medir el 09/01/2027.
+2. **Candidata principal: planos de cajas de sonido en MDF, de Brasil a México** (ver `investigacion/panorama-brasil.md`). Falta ver landing, funnel y precio de Brevettro, y que Martín la elija. Van unas 65 frases desde la nube. Volver a medir el 09/01/2027. También quedan por ver las landings de Nerva Vita, Pilates con rosario, Clube do Idioma y Lucia Cimenes.
 3. Procesar los archivos de Podio que pase. Volver a medir Estrela Guia: faltan 40 anuncios con más de 7 días.
 4. Elegir oferta y país, revisar que no la estén modelando en destino.
 5. Rehacer la oferta de un socio para otro país cuando pase el link.

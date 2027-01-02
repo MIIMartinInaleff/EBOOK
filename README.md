@@ -12,6 +12,7 @@
 | Cita textual del vivo (largo: buscar con grep, no leer entero) | `mentores/matias-etchevers/2026-12-28-negocio-de-los-ebooks/transcripcion.md` |
 | Mejores nichos | `mentores/sin-identificar/historia-nichos-y-testeo.md` |
 | Ofertas en observación | `investigacion/seguimiento.md` |
+| Panorama de Brasil por nicho y candidatas para México | `investigacion/panorama-brasil.md` |
 | Ofertas elegidas para testear y resultados | `investigacion/posibles-testeos.md` |
 | Palabras para buscar, por nicho y país | `investigacion/palabras-clave.md` |
 | Datos crudos de Podio (buscar con grep) | `investigacion/podio/*.csv` |

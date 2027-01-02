@@ -38,6 +38,9 @@ Total = anuncios que cargó Podio. Confirmar siempre en la página del anunciant
 - Curiosos y Creativos (México): 6 anuncios de productos distintos en una sola página; parece estar testeando. Entre ellos, la copia de pilates con rosario.
 - Tai chi: 1.267 anuncios, con apps grandes y promesa de transformar el cuerpo. No seguir.
 
+### Tercera tanda (02/01/2027, unas 38 frases en Brasil)
+Todo en `investigacion/panorama-brasil.md`. Primera verde estimada: planos de cajas de sonido en MDF (Brevettro, 70 activos, unos 43 con más de 7 días), sin vendedores de planos vistos en México. Falta ver la landing.
+
 ## Señales repetidas
 - **Carta canalizada:** aparece en Argentina (13 anuncios) y en Brasil (3 vendedores: 7, 3 y 1 anuncios; el de 7 lleva 236 días).
 - **Retrato o encuentro del alma gemela:** en Brasil, retrato-amor (9 anuncios, 26 días), encontro-de-almas y celestetarot. Matías mostró una de este tipo en Argentina.

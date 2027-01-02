@@ -51,3 +51,16 @@ Una palabra por búsqueda. Las marcadas con * salen del vivo de Matías; el rest
 | 02/01/2027 | oração 7 dias; receitas para vender | Brasil (nube) | Mucho volumen (1.448 y 3.783), casi todo nuevo en lo visto. Hay que afinar |
 | 02/01/2027 | ferida emocional teste; dependência emocional teste | Brasil (nube) | Mala: psicólogos y marcas personales |
 | 02/01/2027 | desafio sem telas; tocar teclado em casa; yoga facial 28 dias; tai chi cadeira | Brasil (nube) | Mala: cursos de concurso, novelas, un spa y apps de ejercicio |
+| 02/01/2027 | projetos de caixas acústicas; caixas de som montar MDF | Brasil (nube) | Muy buena: 105 y 51 anuncios; salió Brevettro |
+| 02/01/2027 | mapas visuais PDF; esquemas elétricos PDF | Brasil (nube) | Buena: 919 y 46; packs a R$ 10 |
+| 02/01/2027 | moldes necessaire | Brasil (nube) | Buena: 177 anuncios, casi todo producto digital en lo visto |
+| 02/01/2027 | produtos de limpeza fórmulas caseiras; limpeza casa receitas caseiras | Brasil (nube) | Buena: 32 y 58; salieron Lucia Cimenes y Nilda |
+| 02/01/2027 | mapas mentais aprenda; alfabetização kit imprimir; receitas crochê PDF; carta canalizada | Brasil (nube) | Buena: mucho producto digital, vendedores chicos y nuevos |
+| 02/01/2027 | exercícios memória idosos imprimir; mapas visuais Bíblia; horta em casa guia; pacote prompts IA; mecânica motos apostila | Brasil (nube) | Regular: 49 a 116 anuncios, mezclado |
+| 02/01/2027 | violão cifras simplificadas; adestramento cães guia; linguagem corporal guia; planilha casal dívidas | Brasil (nube) | Regular: marcas personales y vendedores chicos |
+| 02/01/2027 | projetos de serralheria; plantas de casas prontas; bebê dormir noite guia | Brasil (nube) | Mala: servicios, inmobiliarias y novelas |
+| 02/01/2027 | cachorro xixi lugar certo; mensagens conquistar homem; salvar casamento método | Brasil (nube) | Mala: novelas de apps. No repetir |
+| 02/01/2027 | galinheiro projeto PDF; projetos churrasqueira forno PDF; conserto celular esquemas apostila; medicina natural plantas medicinais livro | Brasil (nube) | Casi nada: 0 a 3 anuncios |
+| 02/01/2027 | planos bocinas; cajas acústicas; bocinas MDF; construye bocinas | México (nube) | Tiendas de audio, ningún vendedor de planos visto |
+| 02/01/2027 | moldes bolsas PDF; ejercicios memoria adultos mayores | México (nube) | Buena: 5 y 73 anuncios, vendedores digitales |
+| 02/01/2027 | progetti casse acustiche (IT); plans enceintes bois (FR); Lautsprecher Baupläne (DE) | Europa (nube) | 0 anuncios |
