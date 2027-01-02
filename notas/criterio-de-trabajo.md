@@ -48,6 +48,10 @@ Antes de inventarlo, mirar qué ofrece la competencia después de pagar. Fuente:
 - **Ver la landing antes de proponer un ángulo (02/01/2027):** Claude propuso "hacé y vendé" para los libros de fieltro sin haberla visto, y el modelo ya lo usaba. El título del anuncio no muestra el ángulo.
 - **Muchos apagados y pocos activos viejos:** puede ser testeo fuerte o anuncios bajados. Anotarlo como riesgo, sobre todo en salud.
 - **Al presentar una oferta, decir siempre la ruta:** dónde la vimos → a dónde la llevamos (pedido de Martín).
+- **Muchos activos no es antigüedad (02/01/2027):** Missionária Flávia tiene 127 activos y 994 apagados, y relanza casi a diario. Mirar fechas antes que el total.
+- **Pasar los 40 no alcanza:** Letícia Felisberto tiene 55 con más de 7 días, pero parece marca personal con curso y WhatsApp. Mirar qué vende y cómo.
+- **Sumar páginas con el mismo texto:** los 150 moldes de bolsos se ven chicos por página y juntos llegan a unos 39 viejos. Que sean del mismo dueño es una inferencia.
+- **Las frases de amor, oración y juegos traen novelas:** no usar esos totales para decir que un nicho está ocupado o libre.
 - Un 0 en una frase no prueba que no haya competencia: probar varias, con las palabras de ese país.
 
 ## Checklist para cada búsqueda de producto

@@ -18,6 +18,8 @@
 | Análisis de la oferta de cajas de sonido (Brevettro) | `investigacion/oferta-cajas-de-sonido.md` |
 | Búsqueda de renta extra y ofertas para girar a ese ángulo | `investigacion/busqueda-renta-extra.md` |
 | Búsqueda de vitalidad masculina y testosterona | `investigacion/busqueda-vitalidad.md` |
+| Panorama Latam → inglés y Europa: candidatas y huecos | `investigacion/panorama-latam-europa.md` |
+| Notas crudas de ese panorama (buscar con grep) | `investigacion/panorama-latam-europa-notas.md` |
 | Ofertas elegidas para testear y resultados | `investigacion/posibles-testeos.md` |
 | Palabras para buscar, por nicho y país | `investigacion/palabras-clave.md` |
 | Datos crudos de Podio (buscar con grep) | `investigacion/podio/*.csv` |

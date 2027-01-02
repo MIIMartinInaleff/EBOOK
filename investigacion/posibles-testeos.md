@@ -11,6 +11,9 @@ Ofertas elegidas para testear. Las que todavía se están mirando van en `seguim
 | La Biblia a crochet, 101 patrones (modelo: Katie McDow, México) | Manualidades / fe | Inglés (EE. UU.) | 0 activos en inglés; 1 la probó y la apagó; en español ya corre ahí | Por definir | Candidata para el segundo testeo. Falta confirmar 40 con más de 7 días y ver la landing |
 | Páginas sensoriales de fieltro (modelo: Mejor Método, vista en México) | Renta extra / niños | Inglés (EE. UU.) sugerido; México ya la tiene | 1 visto en inglés; en México 1 fuerte y 3 chicos | "Hacé y vendé" ya lo usa el modelo. Sumar calculadora y textos de venta | Candidata: 31 con más de 7 días. Landing vista el 02/01/2027. Ver `busqueda-renta-extra.md` |
 | Recetario de shots para la vitalidad del hombre (modelo: 6 páginas, Brasil) | Salud / vitalidad | EE. UU. o México | No se vio ninguna igual en los dos | Por definir | Candidata: 38 activos, 14 con más de 7 días, 457 apagados. Falta la landing. Ver `busqueda-vitalidad.md` |
+| 150 moldes de bolsos, "cosé y vendé" (modelo: Taschenkiste y La Boîte à Sacs, Alemania y Francia) | Renta extra | Inglés (EE. UU.) | Chicos; Solar Libri probó algo igual y casi lo apagó | Por definir | Candidata: 71 activos, unos 39 con más de 7 días. Falta la landing. Ver `panorama-latam-europa.md` |
+| 100 cartas para parejas (modelo: O Jogo do Desejo, Brasil) | Relaciones | EE. UU., Italia o Francia | 1 parecida y chica en EE. UU. | "Noche de cita", no explícito | Candidata: 51 activos, unos 8 con más de 7 días. Falta la landing |
+| 21 días de oración por los hijos (modelo: Missionária Flávia, Brasil) | Fe / madres | EE. UU. o Italia | Ninguna igual vista | Por definir | Candidata: 127 activos, antigüedad sin confirmar, 994 apagados. Falta la landing |
 | Abuela Zaira (mazoabuelagitana) | Espiritualidad | Por definir (no Argentina como destino final) | Por revisar | Por definir | Elegida, sin lanzar |
 
 ## Antes de lanzar

@@ -89,3 +89,10 @@ Una palabra por búsqueda. Las marcadas con * salen del vivo de Matías; el rest
 | 02/01/2027 | exercícios kegel homens; treino em casa homens 40+ calistenia | Brasil (nube) | 53 y 176, casi todo apps |
 | 02/01/2027 | testosterona guía; vitalidad masculina; recetas vitalidad masculina; shots naturales hombres | México (nube) | Regular: 28, 540, 4 y 4; suplementos y apps |
 | 02/01/2027 | testosterone recipes; male vitality natural recipes; increase testosterone naturally guide; men vitality shots recipes | EE. UU. (nube) | Regular: suplementos, dietas y ruido |
+| 02/01/2027 | moldes em PDF renda extra; cartas para casais; jogo para casais; menopausa protocolo receitas; exercícios idosos cadeira; amigurumi receitas PDF; moldes feltro PDF | Brasil (nube) | 167, 161, 383, 41, 75, 113 y 89; "jogo para casais" es casi todo novelas |
+| 02/01/2027 | mensagens para conquistar mulher | Brasil (nube) | 47; salió Letícia Felisberto |
+| 02/01/2027 | próstata guía natural; péndulo guía PDF; apego ansioso guía; ganar dinero plantillas PDF | Latam (nube) | Flojas: 5, 12, 22 y 19 |
+| 02/01/2027 | bag sewing patterns PDF; couples card game printable; 150 Psalms explained | EE. UU. (nube) | Buenas para ver competencia: 44, 3 y 4 |
+| 02/01/2027 | cartamodelli PDF; ricette testosterone naturale; 21 giorni preghiera figli; esercizi sulla sedia | Italia (nube) | 69, 444, 79 y 411; suplementos y redes grandes en la segunda y la cuarta |
+| 02/01/2027 | patrons couture PDF; recettes testostérone naturelle; séduire femme messages guide; 150 Psaumes expliqués | Francia (nube) | 81, 5, 187 y 127 |
+| 02/01/2027 | Schnittmuster PDF | Alemania (nube) | Buena: 97; salió Taschenkiste |
