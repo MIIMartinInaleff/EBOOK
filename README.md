@@ -15,6 +15,7 @@
 | Panorama de Brasil por nicho y candidatas para México | `investigacion/panorama-brasil.md` |
 | Panorama de México: cajas de sonido y ofertas escaladas para otro país | `investigacion/panorama-mexico.md` |
 | **Ranking de ofertas, de mejor a peor (cuadro principal)** | `investigacion/ranking.md` |
+| Método para armar el ebook (segundo cerebro) | `notas/metodo-armar-ebook.md` |
 | Panorama de Argentina: shots, nervio vago y adultos mayores | `investigacion/panorama-argentina.md` |
 | Landings del belén a crochet y de Discipulado Uno a Uno | `investigacion/landings-crochet-y-discipulado.md` |
 | Análisis de la oferta de cajas de sonido (Brevettro) | `investigacion/oferta-cajas-de-sonido.md` |
