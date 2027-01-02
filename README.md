@@ -17,6 +17,7 @@
 | Ofertas elegidas para testear y resultados | `investigacion/posibles-testeos.md` |
 | Palabras para buscar, por nicho y país | `investigacion/palabras-clave.md` |
 | Datos crudos de Podio (buscar con grep) | `investigacion/podio/*.csv` |
+| **Criterio de trabajo: lo aprendido del segundo cerebro y entre Martín y Claude** | `notas/criterio-de-trabajo.md` |
 | Notas propias de testeo y escalado | `notas/testeo-y-escalado.md` |
 | Cómo armamos las landings y las tiendas de socios | `notas/flujo-landings-y-socios.md` |
 | Rediseñar una oferta para otro país: landing, imágenes con IA, VSL y costos | `notas/rediseno-para-otro-mercado.md` |

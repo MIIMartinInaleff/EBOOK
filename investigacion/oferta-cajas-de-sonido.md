@@ -12,6 +12,8 @@ Landing: https://caixas-acusticas.vercel.app/ (leída completa). [Anuncios](http
 
 Captura de Martín (Brasil, activos): de 36 tarjetas a la vista, 18 sin aviso de impresiones bajas, 14 de ellas con más de 7 días. Son las que hay que modelar. El anuncio más viejo a la vista es del 11/12/2026.
 
+Elegida por Martín el 02/01/2027 para el primer testeo. Encaja con la forma que pide el segundo cerebro: sin cara, landing de texto, pago único bajo, manualidades, "para vos o para vender".
+
 ## Funnel
 Anuncio → landing de texto (TSL, sin video ni quiz) → checkout de **Hotmart**. Vercel es solo donde está alojada la página. Mide con Utmify y un rastreador propio.
 - Al salir aparece un cartel con 50% de descuento: R$ 9,95, con otro link de Hotmart.

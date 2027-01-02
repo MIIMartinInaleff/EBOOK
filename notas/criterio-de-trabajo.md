@@ -1,0 +1,55 @@
+# Criterio de trabajo (Martín y Claude)
+
+Lo que fuimos aprendiendo juntos. Cada punto dice de dónde sale. No reemplaza los criterios de Matías ni de Bilbao.
+El segundo cerebro es material de otra persona, de solo lectura: acá van ideas resumidas, nunca precios. Leído el 02/01/2027.
+
+## 1. Elegir una oferta (segundo cerebro)
+| Nivel | Cómo se reconoce |
+|---|---|
+| Debajo de la base | No se recomienda. Se anota y se vuelve a medir |
+| Base | Más de 40 activos con más de 7 días, de la misma oferta |
+| Escalando | 40+ sostenidos 2 a 4 semanas, sumando anuncios nuevos |
+| Whale | 80 a 100+ anuncios, o los mismos corriendo 45 a 90+ días |
+
+- **La cuenta:** total menos los nuevos de la última semana = los de más de 7 días. Se mide por página, no por palabra.
+- Si la misma oferta corre en varias páginas del mismo dueño, se suman.
+- **Qué forma buscar:** sin cara, pago único bajo, landing de texto tipo ecom o quiz, garantía de 7 días, "para vos o para vender". Rubros: manualidades y belleza (costura, crochê, carpintería, papelería).
+- **Qué evitar:** marcas personales, apps, suscripciones, venta por WhatsApp, IA, gastronomía y oficios (electricidad, mecánica).
+- **Cuántos venden lo mismo:** 2 a 6 con gasto sostenido y ninguno domina, entrar; 7 o más, subnicho; 0 o 1, descartar.
+- Si ya la venden en el país destino, se anota cuántos y desde cuándo. Es un dato, no descarta sola.
+
+Fuentes: `claude/skills/cazar/SKILL.md`, `claude/memory/feedback-ofertas-a-modelar.md`.
+
+## 2. Elegir qué anuncios modelar (segundo cerebro)
+1. Copias activas de la misma pieza. 2. Días que lleva. 3. Puesto por impresiones.
+- No modelar los que tienen menos de 100 impresiones ni los de una sola copia con menos de 7 días.
+- Respetar la proporción de videos e imágenes del original.
+- Modelar al original, no a un clon: el más viejo, con más piezas y que renueva cada semana.
+
+Fuente: `claude/skills/clonacion-integral/references/01-caza-rayox-y-arbitraje.md`.
+
+## 3. Backend (segundo cerebro)
+Antes de inventarlo, mirar qué ofrece la competencia después de pagar. Fuente: `claude/memory/decisiones-del-metodo.md`.
+
+## 4. Lo que aprendimos trabajando
+- **Más de 7 días = probada. Menos de 7 = la siguen empujando.** La mejor tiene las dos cosas.
+- **Las impresiones bajas no bajan la oferta**; sirven para elegir anuncios. Lo corrigió Martín y coincide con el segundo cerebro. Matías sí las usa para desconfiar de la oferta [1:15:15].
+- **Vercel es alojamiento**, no donde se vende: el cobro puede ser por Hotmart u otro.
+- **Order bump** va dentro del checkout, antes de pagar. **Upsell** va después.
+- El conector no muestra impresiones ni landing: las capturas de Martín completan eso.
+- Un 0 en una frase no prueba que no haya competencia: probar varias, con las palabras de ese país.
+
+## 5. Cómo trabajamos
+1. Claude busca en Brasil con muchas frases de 2 o 3 palabras.
+2. Cruza con México a fondo. Si ya está escalada ahí, mira Europa.
+3. Martín manda capturas de anuncios, landing y checkout, sin pagar ni dejar datos.
+4. Claude lee todo, lo guarda y lo explica en un cuadro corto, en rioplatense.
+5. Martín decide. Si una regla no le cierra, Claude la chequea en las fuentes y corrige.
+
+## Contradicciones para tener presentes
+| Tema | Una fuente | Otra |
+|---|---|---|
+| Impresiones bajas | Matías: desconfiar de la oferta | Segundo cerebro: no entra en el filtro |
+| Vara | Matías: +50 y +10 días. Bilbao: +45/50 y +1/2 semanas | Segundo cerebro: +40 con más de 7 días |
+| Oficios (electricidad, mecánica) | Hay ofertas activas en Brasil y México | Segundo cerebro: no modelarlos |
+| Conector para medir antigüedad | `cazar`: sirve, con la cuenta de arriba | `RAYO_X/doctrina/09_RAYO_X.md`: no usarlo para eso |

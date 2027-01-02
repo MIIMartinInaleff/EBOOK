@@ -27,9 +27,9 @@ Actualizado: 02/01/2027 (UTC). Leer al empezar un chat nuevo y actualizar al cer
 
 ## Próximos pasos
 1. Cargar saldo en ApiMart (lo decide Martín) y volver a probar. Kie ya se puede usar.
-2. **Candidata principal: planos de cajas de sonido en MDF, de Brasil a México** (ver `investigacion/oferta-cajas-de-sonido.md`). Verde (43 con más de 7 días). Landing y checkout vistos: TSL, R$ 19,90, Hotmart, 4 order bumps. Falta que Martín la elija. Van unas 65 frases desde la nube. Volver a medir el 09/01/2027. También quedan por ver las landings de Nerva Vita, Pilates con rosario, Clube do Idioma y Lucia Cimenes.
+2. **Elegida por Martín el 02/01/2027 para el primer testeo: planos de cajas de sonido en MDF, de Brasil a México** (ver `investigacion/oferta-cajas-de-sonido.md`). Verde (43 con más de 7 días). Landing y checkout vistos: TSL, R$ 19,90, Hotmart, 4 order bumps. Siguiente paso: definir producto, bonos, bumps y precio para México, y después la landing. **Plan B:** moldes de neceseres y bolsos (falta medirla bien). Van unas 65 frases desde la nube. Volver a medir el 09/01/2027. También quedan por ver las landings de Nerva Vita, Pilates con rosario, Clube do Idioma y Lucia Cimenes.
 3. Procesar los archivos de Podio que pase. Volver a medir Estrela Guia: faltan 40 anuncios con más de 7 días.
-4. Elegir oferta y país, revisar que no la estén modelando en destino.
+4. Armar la carpeta de la oferta elegida en `Mis Ofertas`.
 5. Rehacer la oferta de un socio para otro país cuando pase el link.
 6. Probar ApiMart con una imagen y un clip de Omni Ext, con su ok. Por precio, ApiMart para Omni e imágenes y Kie para Veo. Requiere cargar saldo en ApiMart.
 
