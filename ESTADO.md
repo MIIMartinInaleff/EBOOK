@@ -1,6 +1,6 @@
 # Estado y próximos pasos
 
-Actualizado: 01/01/2027 (UTC). Leer al empezar un chat nuevo y actualizar al cerrar.
+Actualizado: 02/01/2027 (UTC). Leer al empezar un chat nuevo y actualizar al cerrar.
 
 ## Preferencias de Martín
 - Mensajes breves y con cuadros.
@@ -21,7 +21,7 @@ Actualizado: 01/01/2027 (UTC). Leer al empezar un chat nuevo y actualizar al cer
 
 ## Próximos pasos
 1. Cargar saldo en ApiMart (lo decide Martín) y volver a probar. Kie ya se puede usar.
-2. Búsqueda en Brasil: un nicho y 60 a 100 frases específicas (promesa, plazo, mecanismo, formato). Sugerido: relaciones (alma gemela). Priorizar quiz + VSL, quiz o VSL.
+2. Búsqueda en Brasil: un nicho y 60 a 100 frases específicas (promesa, plazo, mecanismo, formato). Sugerido: relaciones (alma gemela). Priorizar quiz + VSL, quiz o VSL. Van 27 frases desde la nube, ninguna verde confirmada (ver `investigacion/seguimiento.md`). Falta ver las landings de Nerva Vita, Pilates con rosario y Clube do Idioma, y volver a medir el 09/01/2027.
 3. Procesar los archivos de Podio que pase. Volver a medir Estrela Guia: faltan 40 anuncios con más de 7 días.
 4. Elegir oferta y país, revisar que no la estén modelando en destino.
 5. Rehacer la oferta de un socio para otro país cuando pase el link.

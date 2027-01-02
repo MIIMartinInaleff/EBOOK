@@ -43,3 +43,11 @@ Una palabra por búsqueda. Las marcadas con * salen del vivo de Matías; el rest
 | 02/01/2027 | desinchar em 7 dias | Brasil (nube) | Regular: nutricionistas y productos físicos mezclados |
 | 02/01/2027 | reconquistar ex mensagens | Brasil (nube) | Mala: novelas de apps. No repetir |
 | 02/01/2027 | devocional bíblico acesso vitalício; faça o teste descubra seu tipo ansiedade; frases de adiestramiento, caligrafía e historias bíblicas | Brasil (nube) | Casi nada: frases demasiado largas. Usar 2 o 3 palabras |
+| 02/01/2027 | vidas passadas descubra | Brasil (nube) | Buena: 204 anuncios; salió Selene Arden |
+| 02/01/2027 | projetos de marcenaria | Brasil (nube) | Regular: muebles a medida mezclados; salieron casitas de pájaros |
+| 02/01/2027 | casinhas de passarinho | Brasil (nube) | Buena: 53 anuncios, varios de planos en PDF |
+| 02/01/2027 | aprenda italiano fé | Brasil (nube) | Buena y específica: salió Clube do Idioma |
+| 02/01/2027 | numerologia teste grátis | Brasil (nube) | Regular: 26 anuncios, vendedores chicos |
+| 02/01/2027 | oração 7 dias; receitas para vender | Brasil (nube) | Mucho volumen (1.448 y 3.783), casi todo nuevo en lo visto. Hay que afinar |
+| 02/01/2027 | ferida emocional teste; dependência emocional teste | Brasil (nube) | Mala: psicólogos y marcas personales |
+| 02/01/2027 | desafio sem telas; tocar teclado em casa; yoga facial 28 dias; tai chi cadeira | Brasil (nube) | Mala: cursos de concurso, novelas, un spa y apps de ejercicio |
