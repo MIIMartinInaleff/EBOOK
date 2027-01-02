@@ -5,11 +5,12 @@ Actualizado: 02/01/2027. Este es el cuadro principal: actualizarlo después de c
 | # | Oferta | Sale de | La llevaríamos a | Anuncios activos (con +7 días) | Precio original | A favor | En contra |
 |---|---|---|---|---|---|---|---|
 | 1 | [Ebook para hombres: que ella vuelva a desearte](https://br.duoamora.com/) | Polonia | Argentina (en pesos, con Mercado Pago) y EE. UU. (en inglés); México después | 97 en la [página de origen](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PL&view_all_page_id=882342864971828) (unos 47) | R$ 29,90 / 9,99 € en España | Primera que pasa el filtro de 40. Recién sale de Polonia | El dueño ya corre en AR y MX desde el 02/01, en euros |
-| 2 | Cartas para parejas (O Jogo do Desejo) | Brasil | EE. UU. | 53 (8) | R$ 17 | En EE. UU. solo se vio 1 parecida, con 2 anuncios | Pocos anuncios viejos |
-| 3 | Páginas sensoriales de fieltro (Mejor Método) | México | EE. UU. | 31 con +7 días, medición anterior | USD 5 | Renta extra, landing vista | No llega a 40 |
-| 4 | Pack de diseños para láser | Brasil | Croacia o Chequia | 127 (unos 20), medición anterior | R$ 29,90 | Nadie visto en idioma local | Países chicos |
-| 5 | Pilates con rosario | Brasil | Italia | 38 (2), medición anterior | Sin ver | Idea distinta, fe | Muy nueva |
-| 6 | Recetario de shots para hombres | Brasil (gratis) | Argentina | No se vio a nadie vendiéndolo con anuncios activos | Parecido: USD 9,99 | Martín ve floja a la competencia | Dos vendedores parecidos, apagados |
+| 2 | [Ebook para mujeres: que no te olvide (Doce Obsessão)](https://doceobsessao.com.br/pv2/) | Brasil | Argentina; Italia como segunda opción | 201 en la búsqueda del título, incluye combos (unos 150) | R$ 39,90 | Pasa el filtro de sobra; anuncio activo desde agosto. En Argentina no se vio otro ebook igual | Marca personal (Felipe Alves): hay que hacerla sin cara. Muses compite con suscripción |
+| 3 | Cartas para parejas (O Jogo do Desejo) | Brasil | EE. UU. | 53 (8) | R$ 17 | En EE. UU. solo se vio 1 parecida, con 2 anuncios | Pocos anuncios viejos |
+| 4 | Páginas sensoriales de fieltro (Mejor Método) | México | EE. UU. | 31 con +7 días, medición anterior | USD 5 | Renta extra, landing vista | No llega a 40 |
+| 5 | Pack de diseños para láser | Brasil | Croacia o Chequia | 127 (unos 20), medición anterior | R$ 29,90 | Nadie visto en idioma local | Países chicos |
+| 6 | Pilates con rosario | Brasil | Italia | 38 (2), medición anterior | Sin ver | Idea distinta, fe | Muy nueva |
+| 7 | Recetario de shots para hombres | Brasil (gratis) | Argentina | No se vio a nadie vendiéndolo con anuncios activos | Parecido: USD 9,99 | Martín ve floja a la competencia | Dos vendedores parecidos, apagados |
 
 ## Detalle de la n.º 1: Duo Amora
 - "Desperte o Desejo Dela" / "Despierta su deseo". Ebook para hombres cuya mujer dejó de desearlos. Página de venta larga, sin video ni quiz, garantía de 90 días y un bono. Italia y Alemania: 14,99 €.
@@ -65,4 +66,18 @@ La regla del segundo cerebro sigue siendo más de 40 anuncios con más de 7 día
 | Fe Alves (105784057830847) | Manual da Reconquista y Doce Obsessão R$ 39,90; combos R$ 49,90; otros títulos | 582 en toda la página, varios productos | Vistos desde el 22/12; falta contar por producto |
 | Antonella Roweder / Allora (221862007671974 / 962945433578705) | 50 mensajes listos para que él corra atrás, R$ 27 | 117 entre las dos | Los 40 vistos se crearon el 31/12: muy nueva |
 
-- Candidata: Fe Alves, Brasil a Argentina o México. Falta ver landing, contar anuncios viejos por producto y revisar competencia. En Argentina ya se vieron Juli Tarot y El Código Reconecta con temas cercanos (landings sin ver).
+### Doce Obsessão (Fe Alves), medida el 02/01/2027
+- Medición: 201 activos para "Doce Obsessão" en su página; los 50 más nuevos arrancaron desde el 26/12, quedan unos 150 más viejos. Incluye el "Combo Encanto da Sereia". Vistos activos desde el 27/08/2026.
+- Landing: promesa "mujer imposible de olvidar, sin rogar ni perseguir"; mecanismo con nombre ("Éter"); ebook + audiolibro + herramienta + clase secreta; garantía de 7 días. Sin video ni quiz en /pv2.
+- Checkout PagTrust (Pix, tarjeta en cuotas): 3 extras antes de pagar, "O Chá da Cleópatra", "O Canto da Sereia" y "O Manual Proibido". El precio se muestra como suma por cuota (R$ 2,68, 4,02 y 1,33); al contado serían unos R$ 19,90, 29,90 y 9,90 (cálculo de Claude).
+- Fuera de Brasil: los mismos 43 activos aparecen en Argentina, México y EE. UU./Italia/España; los vistos están en portugués. No se vio versión en otro idioma.
+
+| Destino | Quién está | Lectura (Claude) |
+|---|---|---|
+| Argentina | Muses (115, suscripción), Clave del Amor (2 anuncios), El Código Reconecta (para hombres, los vistos apagados) | Mejor hueco visto |
+| Italia | Muses (359, suscripción), Sofiadinuovoconte (16 activos, desde noviembre, landing sin ver) | Posible, segundo |
+| México | Muses (217), Reconquista Silenciosa (1488532781017754): 30 activos, todos con más de 7 días, misma promesa, hecha en Impultienda, paga en COP | Más ocupado |
+| Francia y EE. UU. | Muses y novelas tapan los resultados | Sin conclusión |
+
+- Búsqueda no exhaustiva. Dr. Claire Bennett (owered.me) parece una app; su landing bloquea la visita.
+- Riesgo: los anuncios se apoyan en la cara de Felipe Alves. Bilbao dice evitar marcas personales. Se toma el ángulo y la estructura, no su nombre, cara ni testimonios.
