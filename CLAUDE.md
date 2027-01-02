@@ -3,6 +3,7 @@
 Repo para guardar clases de mentores y desarrollar criterio en la venta de ebooks (plataforma: Impultienda).
 
 ## Cómo trabajar
+- Hablar siempre en español rioplatense (argentino, con voseo).
 - Responder breve, conciso y al grano. Extenderse solo si se pide.
 - En ebooks, basarse en el material de los mentores. Si algo no está ahí, decirlo; no inventar consejos.
 - Separar siempre lo que dijo el mentor de cualquier interpretación, y citar la fuente.

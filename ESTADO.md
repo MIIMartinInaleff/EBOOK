@@ -3,12 +3,13 @@
 Actualizado: 02/01/2027 (UTC). Leer al empezar un chat nuevo y actualizar al cerrar.
 
 ## Preferencias de Martín
+- Hablarle en español rioplatense (argentino, con voseo).
 - Mensajes breves y con cuadros.
 - El repo es público y no le importa: subir todo directo. Afuera quedan solo claves y datos de socios.
 - Antes de gastar plata o activar algo, pedirle el ok.
 
 ## Conexiones
-- Entorno: ECOM E. Hosts habilitados: `api.kie.ai`, `api.apimart.ai`, `www.youtube.com`.
+- Entorno: ECOM E. Hosts habilitados: `api.kie.ai`, `api.apimart.ai`, `www.youtube.com`, `caixas-acusticas.vercel.app`.
 - Claves probadas el 01/01/2027 (UTC), solo consultando saldo:
   - `KIE_API_KEY`: funciona, 244 créditos.
   - `APIMART_API_KEY`: reconocida, pero con saldo USD 0. Rechaza todo (error 402), incluso ver saldo y modelos, hasta cargar saldo.
@@ -26,7 +27,7 @@ Actualizado: 02/01/2027 (UTC). Leer al empezar un chat nuevo y actualizar al cer
 
 ## Próximos pasos
 1. Cargar saldo en ApiMart (lo decide Martín) y volver a probar. Kie ya se puede usar.
-2. **Candidata principal: planos de cajas de sonido en MDF, de Brasil a México** (ver `investigacion/panorama-brasil.md`). Falta ver landing, funnel y precio de Brevettro, y que Martín la elija. Van unas 65 frases desde la nube. Volver a medir el 09/01/2027. También quedan por ver las landings de Nerva Vita, Pilates con rosario, Clube do Idioma y Lucia Cimenes.
+2. **Candidata principal: planos de cajas de sonido en MDF, de Brasil a México** (ver `investigacion/oferta-cajas-de-sonido.md`). Amarilla fuerte. Landing vista: TSL, R$ 19,90, Hotmart. Falta ver el checkout y que Martín la elija. Van unas 65 frases desde la nube. Volver a medir el 09/01/2027. También quedan por ver las landings de Nerva Vita, Pilates con rosario, Clube do Idioma y Lucia Cimenes.
 3. Procesar los archivos de Podio que pase. Volver a medir Estrela Guia: faltan 40 anuncios con más de 7 días.
 4. Elegir oferta y país, revisar que no la estén modelando en destino.
 5. Rehacer la oferta de un socio para otro país cuando pase el link.

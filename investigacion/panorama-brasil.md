@@ -6,13 +6,14 @@ Qué se está vendiendo en Brasil y qué tan ocupado está en México y otros pa
 - Verde: más de 40 anuncios activos con más de 7 días de la misma oferta. Amarilla: 15 a 40, o muchos pero nuevos. Roja: el resto.
 - "Total de la frase" incluye ruido; no son todos competidores.
 - Un 0 quiere decir que esa frase no trajo nada, no que no exista competencia.
-- En ninguna se vio la landing, el funnel ni el precio final.
+- Solo se vio la landing de Brevettro. En las demás falta landing, funnel y precio final.
+- El conector no muestra las impresiones: antes de dar una verde, contar en la web los anuncios sin "Número de impresiones bajo".
 
 ## Candidatas para México
 
 | # | Oferta | Brasil | México y otros países | Estado |
 |---|---|---|---|---|
-| 1 | **Planos de cajas de sonido en MDF** ("+2.000 projetos"). [Brevettro](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=110250467992426) | 70 activos. Con más de 7 días: 34 vistos uno por uno, unos 43 estimados (los otros 9 son más viejos por orden de creación). El más viejo visto, 21 días | México: 9 frases, ningún vendedor de planos visto; solo tiendas de audio. Italia, Francia y Alemania: 0. EE. UU.: 1 vendedor de diseños a medida (2 anuncios) | **Verde estimada**, falta la landing |
+| 1 | **Planos de cajas de sonido en MDF** ("+2.000 projetos"). [Brevettro](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=110250467992426) | 70 activos. Con más de 7 días: 34 vistos uno por uno, unos 43 estimados (los otros 9 son más viejos por orden de creación). El más viejo visto, 21 días | México: 9 frases, ningún vendedor de planos visto; solo tiendas de audio. Italia, Francia y Alemania: 0. EE. UU.: 1 vendedor de diseños a medida (2 anuncios) | **Amarilla fuerte**: en la captura de Martín solo 18 de 36 tarjetas no tienen impresiones bajas. Ver `oferta-cajas-de-sonido.md` |
 | 2 | **Moldes de neceseres y bolsos**. [Fiz Bem](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1541130902421860), R$ 10 | Frase: 177. Los vistos, de 1 día | "moldes neceser cosmetiquera": 0. "moldes bolsas PDF": 5 anuncios de 5 páginas; Ascenso Digital lleva unos 219 días | Amarilla, muy nueva |
 | 3 | **Guías visuales de oficios** (electricidad, mecánica). [Obra Descomplicada](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1028442997012826) | 32 activos entre varios productos, unos 5 con más de 7 días | "electricidad guías visuales": 9 anuncios, red Aprendia, el más viejo unos 81 días | Amarilla. En México ya existe, con pocos vendedores |
 
@@ -65,6 +66,6 @@ Qué se está vendiendo en Brasil y qué tan ocupado está en México y otros pa
 - **Fiz Bem** tiene 861 anuncios de muchos productos distintos. Sirve como catálogo de ideas: mapas de Kardec, moldes, cortes láser, planes de lectura de la Biblia.
 
 ## Próximos pasos
-1. Ver la landing, el funnel y el precio de Brevettro (captura de Martín o extensión de Chrome).
+1. Brevettro: landing vista (`oferta-cajas-de-sonido.md`). Falta el checkout.
 2. Confirmar qué vende Lucia Cimenes.
 3. Volver a medir las candidatas el 09/01/2027.

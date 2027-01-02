@@ -13,6 +13,7 @@
 | Mejores nichos | `mentores/sin-identificar/historia-nichos-y-testeo.md` |
 | Ofertas en observación | `investigacion/seguimiento.md` |
 | Panorama de Brasil por nicho y candidatas para México | `investigacion/panorama-brasil.md` |
+| Análisis de la oferta de cajas de sonido (Brevettro) | `investigacion/oferta-cajas-de-sonido.md` |
 | Ofertas elegidas para testear y resultados | `investigacion/posibles-testeos.md` |
 | Palabras para buscar, por nicho y país | `investigacion/palabras-clave.md` |
 | Datos crudos de Podio (buscar con grep) | `investigacion/podio/*.csv` |
