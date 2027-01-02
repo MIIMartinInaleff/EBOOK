@@ -27,7 +27,10 @@ Actualizado: 02/01/2027 (UTC). Leer al empezar un chat nuevo y actualizar al cer
 
 ## Próximos pasos
 1. Cargar saldo en ApiMart (lo decide Martín) y volver a probar. Kie ya se puede usar.
-2. **Elegida por Martín el 02/01/2027 para el primer testeo: planos de cajas de sonido en MDF, de Brasil a México** (ver `investigacion/oferta-cajas-de-sonido.md`). Verde (43 con más de 7 días). Landing y checkout vistos: TSL, R$ 19,90, Hotmart, 4 order bumps. Siguiente paso: definir producto, bonos, bumps y precio para México, y después la landing. **Plan B:** moldes de neceseres y bolsos (falta medirla bien). Van unas 65 frases desde la nube. Volver a medir el 09/01/2027. También quedan por ver las landings de Nerva Vita, Pilates con rosario, Clube do Idioma y Lucia Cimenes.
+2. **Cajas de sonido (Brevettro), elegida el 02/01/2027: destino en duda.** En México hoy no la vende nadie, pero 3 páginas la probaron y la apagaron. Martín tiene que decidir si sigue ahí, cambia de destino o cambia de oferta. El plan B (moldes de neceseres) no sirve para México: muy trabajado. Ver `investigacion/panorama-mexico.md`.
+   - **Candidata nueva:** La Biblia a crochet (Katie McDow), de México a inglés. Falta su landing y confirmar 40 con más de 7 días.
+   - Volver a medir el 09/01/2027: Brevettro, Katie McDow, Aztheca Store y Bafle Pro.
+   - Landings por ver: Katie McDow, Saber Cristão, Lucia Cimenes, Nerva Vita, Pilates con rosario y Clube do Idioma. Claude pasa el link de la Biblioteca y Martín trae la landing.
 3. Procesar los archivos de Podio que pase. Volver a medir Estrela Guia: faltan 40 anuncios con más de 7 días.
 4. Armar la carpeta de la oferta elegida en `Mis Ofertas`.
 5. Rehacer la oferta de un socio para otro país cuando pase el link.

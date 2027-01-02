@@ -12,7 +12,9 @@ Landing: https://caixas-acusticas.vercel.app/ (leída completa). [Anuncios](http
 
 Captura de Martín (Brasil, activos): de 36 tarjetas a la vista, 18 sin aviso de impresiones bajas, 14 de ellas con más de 7 días. Son las que hay que modelar. El anuncio más viejo a la vista es del 11/12/2026.
 
-Elegida por Martín el 02/01/2027 para el primer testeo. Encaja con la forma que pide el segundo cerebro: sin cara, landing de texto, pago único bajo, manualidades, "para vos o para vender".
+**Alerta en México (02/01/2027):** hoy nadie la vende ahí, pero al menos 3 páginas la probaron entre noviembre y diciembre de 2026 y la apagaron. Detalle en `panorama-mexico.md`. Destino a revisar con Martín.
+
+Elegida por Martín el 02/01/2027 para el primer testeo, antes de ver esa alerta. Encaja con la forma que pide el segundo cerebro: sin cara, landing de texto, pago único bajo, manualidades, "para vos o para vender".
 
 ## Funnel
 Anuncio → landing de texto (TSL, sin video ni quiz) → checkout de **Hotmart**. Vercel es solo donde está alojada la página. Mide con Utmify y un rastreador propio.
@@ -49,7 +51,8 @@ Orden de la página: promesa y precio, categorías con fotos, un proyecto por de
 Videos de taller e imágenes verticales. Ganchos (traducidos): "Elegí el proyecto, cortá el MDF y armá tu caja", "¿Tenés un parlante tirado en casa?", "Todos creen que salió de fábrica", "Me sacaron del sonido en el asado".
 
 ## Para llevarla a México (interpretación, no lo dijo un mentor)
-- A favor: no vimos vendedores de planos en México; la página tiene dos ángulos (hobby e ingresos).
+- A favor: no vimos vendedores de planos activos en México; la página tiene dos ángulos (hobby e ingresos).
+- En contra: 3 páginas ya la probaron en México y la apagaron.
 - En contra: el producto no es solo un PDF, también tiene buscador y calculadora. Hay que producir proyectos con medidas que funcionen, no copiar los de ellos.
 - Adaptar: "bocinas" en vez de "altavoces", pesos mexicanos, precio y medida de la placa de MDF de allá.
 - La captura en español es una traducción del navegador; la página original está en portugués.

@@ -64,3 +64,7 @@ Una palabra por búsqueda. Las marcadas con * salen del vivo de Matías; el rest
 | 02/01/2027 | planos bocinas; cajas acústicas; bocinas MDF; construye bocinas | México (nube) | Tiendas de audio, ningún vendedor de planos visto |
 | 02/01/2027 | moldes bolsas PDF; ejercicios memoria adultos mayores | México (nube) | Buena: 5 y 73 anuncios, vendedores digitales |
 | 02/01/2027 | progetti casse acustiche (IT); plans enceintes bois (FR); Lautsprecher Baupläne (DE) | Europa (nube) | 0 anuncios |
+| 02/01/2027 | planos cajas acústicas; planos bafles (en **apagados**) | México (nube) | Muy buena: 74 y 71; salieron 3 que la probaron y apagaron |
+| 02/01/2027 | patrones PDF; moldes tamaño real; guía digital bonos garantía | México (nube) | Buena: 656, 222 y 432; mucho producto digital. Salieron Katie McDow, Aztheca y Saber Cristão |
+| 02/01/2027 | planos carpintería; proyectos MDF; planos muebles PDF; plantillas imprimibles | México (nube) | Buena: 206, 176, 71 y 65; vendedores digitales |
+| 02/01/2027 | cajones bocinas; cajón subwoofer; bocinas medidas; cajas altavoces | México (nube) | Mala: tiendas de audio y autos |

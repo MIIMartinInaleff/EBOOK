@@ -37,12 +37,14 @@ Antes de inventarlo, mirar qué ofrece la competencia después de pagar. Fuente:
 - **Vercel es alojamiento**, no donde se vende: el cobro puede ser por Hotmart u otro.
 - **Order bump** va dentro del checkout, antes de pagar. **Upsell** va después.
 - El conector no muestra impresiones ni landing: las capturas de Martín completan eso.
+- **Mirar también los apagados en el país destino.** Cajas de sonido daba 0 activos en México, pero 3 páginas ya la habían probado y apagado. Sin activos no quiere decir virgen.
+- **Separar lo estacional:** en fechas fuertes, medir aparte los anuncios de temporada.
 - Un 0 en una frase no prueba que no haya competencia: probar varias, con las palabras de ese país.
 
 ## 5. Cómo trabajamos
 1. Claude busca en Brasil con muchas frases de 2 o 3 palabras.
 2. Cruza con México a fondo. Si ya está escalada ahí, mira Europa.
-3. Martín manda capturas de anuncios, landing y checkout, sin pagar ni dejar datos.
+3. Claude pasa el link de la Biblioteca de Anuncios; Martín entra, saca la landing y se la pasa (lo ofreció el 02/01/2027). También capturas de anuncios y checkout, sin pagar ni dejar datos.
 4. Claude lee todo, lo guarda y lo explica en un cuadro corto, en rioplatense.
 5. Martín decide. Si una regla no le cierra, Claude la chequea en las fuentes y corrige.
 
