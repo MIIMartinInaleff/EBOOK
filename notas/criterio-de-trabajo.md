@@ -97,3 +97,8 @@ Seguirlo siempre que Martín pida buscar productos.
 | Vara | Matías: +50 y +10 días. Bilbao: +45/50 y +1/2 semanas | Segundo cerebro: +40 con más de 7 días |
 | Oficios (electricidad, mecánica) | Hay ofertas activas en Brasil y México | Segundo cerebro: no modelarlos |
 | Conector para medir antigüedad | `cazar`: sirve, con la cuenta de arriba | `RAYO_X/doctrina/09_RAYO_X.md`: no usarlo para eso |
+
+## Checkout en Argentina
+- Martín: en Argentina la gente ve euros y no compra; con Mercado Pago directo hay menos fricción.
+- **Respaldado por el segundo cerebro:** Argentina siempre en tienda separada, en pesos y con Mercado Pago; nunca cobrar en dólares con tarjeta internacional (`clonacion-integral/references/01-caza-rayox-y-arbitraje.md` §5). "Un país sin su medio local no compra aunque tu checkout funcione" (`09_RAYO_X.md` §11.2).
+- Otros países según esa misma tabla: Brasil con Pix; Polonia con BLIK; México y EE. UU. con Whop o Stripe. Los precios de ahí no se usan: pueden estar viejos.

@@ -21,6 +21,9 @@ Actualizado: 02/01/2027. Este es el cuadro principal: actualizarlo después de c
 - **Corrección (02/01/2027):** los anuncios de Argentina (30), México (27) y España (10) son en gran parte los mismos. Parece una sola campaña en español para varios países, no una entrada dedicada a Argentina (interpretación). El hueco es una versión local, no un mercado vacío.
 - Checkout en español: 9,99 €, cobra Stripe, muestra Bizum (España) y Link; Mercado Pago no aparece. Extras: audiolibro 6,99 € y "El kit de la pasión" (plan de 5 días más ebook) 16,99 €. En Brasil: Pix, R$ 29,90 + 19,90 + 49,90. Visto desde la nube: falta confirmar qué ve alguien desde Argentina.
 - Estructura del ebook: 5 capítulos (qué le impide desearte; por qué aceptás la rutina; lenguaje corporal; despertar a la mujer; que te desee cada día) y capítulo bonus (su deseo para siempre).
+- **Por país (02/01/2027, activos de sus tres páginas):** Brasil 36 (vistos 9 en portugués, entre los 15 más nuevos; cobra en reales con Pix), EE. UU. 6 (5 en español y 1 balcánico, ninguno en inglés).
+- **Competidores con tema parecido:** Olivia Brooks, 284 activos en EE. UU., los 50 más nuevos todos del 02/01. Calvin Mercer (1359339323929531), 158 activos en Brasil, con "plan personalizado" en inglés, portugués y español. Entre Olivia, Calvin, Gavin Prescott y Jennifer Hayes suman 136 activos en Argentina y 279 en México; entre los 10 vistos de cada país hay de Calvin en español y de Jennifer en inglés. **Landings sin ver: falta confirmar si venden lo mismo.**
+- Producto propio en curso: título provisorio "Que vuelva a buscarte". El ebook NO se sube a este repo porque es público.
 - Anuncio polaco más viejo visto: 28/11/2026 (1460131695614905).
 - Falta: confirmar los 47, ver lo que ofrece después de pagar, y mirar si sus anuncios de Argentina siguen prendidos en unos días.
 
