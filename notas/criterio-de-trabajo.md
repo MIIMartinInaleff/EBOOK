@@ -71,6 +71,7 @@ Seguirlo siempre que Martín pida buscar productos.
 ### Huecos en países chicos (02/01/2027, Biblioteca de Anuncios)
 - Hueco, según Martín: un lugar donde la gente tiene el problema y nadie vende la solución.
 - Señal buena: hay anuncios del problema (suplementos, clínicas, talleres) y ninguno del ebook.
+- Tamaño del mercado (Martín, 02/01/2027): siempre es mejor un país con mucha población; los chicos igual sirven, como segunda opción. No lo respalda un mentor.
 - Probar una sola palabra en el idioma local antes de decir que no hay nadie.
 - Mirar páginas que lanzan en muchos idiomas chicos (Neuralforkids) para sacar ideas. Detalle en `investigacion/huecos-paises-chicos.md`.
 
