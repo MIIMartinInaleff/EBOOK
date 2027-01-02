@@ -22,6 +22,13 @@ Qué se está vendiendo en Brasil y qué tan ocupado está en México y otros pa
 - **Riesgo:** Brevettro ya anuncia en México (19 anuncios, 8 con más de 7 días), con un cotizador para canceleros. Podría llevar también las cajas.
 - Frases probadas en México: planos cajas acústicas, planos bafles bocinas, proyectos cajas acústicas, bocinas cajones proyectos, planos bocinas, cajones subwoofer planos, cajas acústicas, bocinas MDF, construye bocinas. Además, "bafles madera" y "planos altavoces madera PDF" en varios países juntos.
 
+### ¿Más o menos de 7 días? (pregunta de Martín, 02/01/2027)
+- **Más de 7 días = ya probada.** Segundo cerebro (`claude/skills/cazar/SKILL.md`): más de 40 activos con más de 7 días. Matías: más de 50 anuncios y 10 o 15 días prendida [1:19:34]. Bilbao: +45/50 anuncios y +1/2 semanas (Regla 3).
+- **Nuevos en los últimos 7 días = sigue escalando.** El segundo cerebro llama "escalando" a la que sostiene 40+ durante 2 a 4 semanas y suma anuncios nuevos. Muchos días y ningún anuncio nuevo es piloto automático.
+- **Oferta joven:** la "pepita de oro" de Matías tiene de 7 a 14 días y escaló rápido [1:20:24]. Habla de la edad de la oferta, no de anuncios de menos de 7 días.
+- Brevettro: 27 nuevos de la última semana y unos 43 más viejos; el más viejo visto, 21 días. Pasó la ventana de 7 a 14 días.
+- Ojo: según el segundo cerebro (`RAYO_X/doctrina/09_RAYO_X.md`), el conector no sirve para confirmar la antigüedad. Hay que verificarla en la web de la Biblioteca.
+
 ## Otras para mirar
 
 | Oferta | Brasil | Afuera | Lectura |
