@@ -95,6 +95,7 @@ Seguirlo siempre que Martín pida buscar productos.
 |---|---|---|
 | Impresiones bajas | Matías: desconfiar de la oferta | Segundo cerebro: no entra en el filtro |
 | Vara | Matías: +50 y +10 días. Bilbao: +45/50 y +1/2 semanas | Segundo cerebro: +40 con más de 7 días |
+| Cuándo apagar | Matías: a las 24 h sin ventas [0:43:15] | Segundo cerebro: no antes de gastar 2 a 3 veces el costo por compra |
 | Oficios (electricidad, mecánica) | Hay ofertas activas en Brasil y México | Segundo cerebro: no modelarlos |
 | Conector para medir antigüedad | `cazar`: sirve, con la cuenta de arriba | `RAYO_X/doctrina/09_RAYO_X.md`: no usarlo para eso |
 

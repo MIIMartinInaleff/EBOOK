@@ -6,6 +6,7 @@ Actualizado: 02/01/2027 (UTC). Leer al empezar un chat nuevo y actualizar al cer
 - Hablarle en español rioplatense (argentino, con voseo).
 - Mensajes breves y con cuadros. Para pasar landings le gustó el cuadro "Landing / Sale de / La llevaríamos a".
 - El repo es público y no le importa: subir todo directo. Afuera quedan solo claves y datos de socios.
+- **Aprender juntos (02/01/2027):** guardar cada investigación y cada duda resuelta, con su fuente, en `notas/dudas-resueltas.md`.
 - Antes de gastar plata o activar algo, pedirle el ok.
 - **Prioriza la acción (02/01/2027):** juntar unas cuantas ofertas ahora y testear lo antes posible. Volver a medir una oferta es un control en paralelo, nunca un motivo para frenar.
 
