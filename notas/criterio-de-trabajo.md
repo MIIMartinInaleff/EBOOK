@@ -45,7 +45,8 @@ Antes de inventarlo, mirar qué ofrece la competencia después de pagar. Fuente:
 Seguirlo siempre que Martín pida buscar productos.
 1. **Origen:** medir por página. Total menos los nuevos de la última semana, y que pase 40.
 2. **Es una sola oferta:** separar los productos distintos y lo estacional.
-3. **Destino, activos:** varias frases en el idioma del país. Quién la vende y desde cuándo.
+3. **Destino, activos:** buscar también si el mismo dueño usa otra página para ese idioma (Saber Cristão en español, Christian Knowledge en inglés).
+   Probar varias frases en el idioma del país. Quién la vende y desde cuándo.
 4. **Destino, apagados:** quién la probó y dejó. Es una señal, no una prueba: puede haber fallado la ejecución.
 5. **El vendedor original:** mirar si ya anuncia en el país destino, también en otro idioma.
 6. **Landing y checkout:** Claude pasa el link de la Biblioteca y Martín trae la landing.

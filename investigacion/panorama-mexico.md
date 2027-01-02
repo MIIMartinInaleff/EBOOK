@@ -50,5 +50,5 @@ No llegan por total: Clara Editorial 36, Lúcia Prado 36 (moldes del Niño Dios)
 - **En contra:** parte del empuje es navideño ("nacimiento": 59 anuncios; "Biblia": 50, con 12 viejos). Hay que ver si se sostiene después de Reyes. Son 101 patrones que hay que producir y que tienen que funcionar.
 
 ## Próximo
-1. Martín pasa la landing de Katie McDow y la de Saber Cristão.
+1. Landings vistas: belén (Katie McDow) y discipulado (Saber Cristão), en `landings-crochet-y-discipulado.md`. El discipulado ya está ocupado en inglés. Falta la landing de La Biblia a crochet.
 2. Volver a medir Katie McDow y Aztheca el 09/01/2027.
