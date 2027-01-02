@@ -26,7 +26,7 @@ Actualizado: 02/01/2027 (UTC). Leer al empezar un chat nuevo y actualizar al cer
 - ApiMart: base `https://api.apimart.ai/v1`, mismo tipo de autorización.
 - Segundo cerebro: carpeta `SegundoCerebro` en su PC, solo lectura. Si se corta, pedir la carpeta de nuevo.
 - Biblioteca de Anuncios: el conector de Meta (`ads_library_search`) funciona desde la nube, con la compu apagada (probado el 01/01/2027, Brasil). No devuelve el link de la landing.
-- Búsqueda nocturna: Martín la quiere; falta programarla con su ok.
+- **Radar diario programado (02/01/2027):** todos los días 11:38 de Argentina, en un chat nuevo por día. Ver `notas/radar-diario.md`.
 - Impultienda: falta conectarla.
 
 ## Plan de testeos (lo definió Martín)

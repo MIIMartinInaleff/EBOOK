@@ -40,6 +40,14 @@ Armado el 02/01/2027. Cada duda, su respuesta corta y de dónde sale. **Cada dud
 | ¿Cuándo apago? | **Se contradicen:** Matías, a las 24 h sin ventas. Cerebro: no cortar antes de gastar 2 a 3 veces el costo por compra | Matías [0:43:15]. `05-foso-competitivo-y-errores-caros.md` |
 | ¿Qué error cuesta caro con un PDF? | Dejar "envío gratis" o "tapa dura" del original: trae reclamos. Aclarar que es digital | Misma |
 
+## Herramientas
+| Duda | Respuesta | Fuente |
+|---|---|---|
+| ¿Impultienda tiene antibot? | Sí, parece venir puesto en todas sus tiendas: 4 de 4 con dominio impultienda.ar devolvieron la verificación de Cloudflare a Claude. La página principal de Impultienda no. El cerebro no lo menciona | Prueba propia, 02/01/2027 |
+| ¿Molesta a los compradores? | A Martín se le abrieron. No se sabe si a algún comprador le aparece: preguntar a soporte | Martín |
+| ¿Cómo leemos una tienda ajena de Impultienda? | Con capturas de Martín. No se saltea la verificación | Claude |
+| ¿Y la tienda propia? | El conector de Impultienda lee y edita el HTML de la tienda propia | Cerebro: `03-landing-imagenes-e-impultienda.md` |
+
 ## Todavía sin resolver
 - Si el upsell de un clic funciona con Mercado Pago en Impultienda: preguntar a soporte.
 - Extras en el checkout, sí o no, para el primer testeo. Claude propone 1 o 2, más 1 oferta después de pagar.
