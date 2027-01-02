@@ -18,6 +18,10 @@ Mercado de origen: Argentina, unas 45 búsquedas más cruces en otros países. F
 - **Interpretación, sin confirmar:** puede ser una página de fachada, que se le muestra a quien no llega desde el anuncio, mientras el comprador ve otra. Encajaría con 9 páginas con el mismo título y 457 apagados.
 - **Riesgo:** los anuncios prueban que alguien paga por esas visitas, no que alguien compre un recetario.
 
+- **Según el segundo cerebro, hoy los shots son "inventar":** se regalan y no se vio a nadie vendiéndolos. Falta encontrar un vendedor que escale o asumirlo como apuesta.
+- **Testofuerte, visto por Martín (02/01/2027):** landing muy mejorable; el botón "ver más" va directo al checkout y no usa Impultienda. Su lectura: la competencia en Argentina está floja.
+- **Para revisar Martín:** Vitta & Equilíbrio desde el celular, jdprodutosdigitais (1475271855674047, Brasil, "testosterona baixa", desde el 30/12), Viktor Marin y Vida, Salud y Nutricion.
+
 ## Nervio vago: por qué se baja
 Productos de Isabel Navarro: "+120 Actividades del Nervio Vago" y "+90 Protocolos Somáticos"; ya los tiene en italiano y "+200 Somatic Tools" en inglés (EE. UU.). Landing y precio sin ver.
 

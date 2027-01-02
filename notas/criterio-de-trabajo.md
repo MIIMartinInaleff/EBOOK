@@ -71,6 +71,9 @@ Seguirlo siempre que Martín pida buscar productos.
 ### Página gratis con muchos anuncios (02/01/2027)
 - Muchos anuncios a una página sin precio prueban que alguien paga por las visitas, no que la gente compre. Puede ser una fachada o juntar público.
 - Antes de armar un producto propio desde ahí: buscar quién lo vende de verdad. Si no aparece nadie, testear chico. Es interpretación de Claude, no lo dijo un mentor.
+- **Regla del segundo cerebro:** vender lo que otro regala solo es seguro si ese mismo producto ya tiene competidores vendiéndolo y escalando. "Si nadie lo vende, estás inventando." (`RAYO_X/casos/CASO_oposiciones_polaris.md`, lección 3)
+- Por qué importa: si inventás y no vende, no sabés si falló el mercado o tu ejecución (`RAYO_X/doctrina/09_RAYO_X.md`).
+- Abrir la landing también dentro del navegador de Facebook o Instagram (misma doctrina, 8.5): ahí cae casi todo el tráfico. No tiene nada sobre páginas de fachada.
 - Mirar siempre si la oferta fuerte ya se copió en otros idiomas: el nervio vago pasaba el filtro en Argentina y estaba ocupado en 8 países más.
 
 ### Huecos en países chicos (02/01/2027, Biblioteca de Anuncios)
