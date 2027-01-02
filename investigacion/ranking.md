@@ -74,7 +74,7 @@ La regla del segundo cerebro sigue siendo más de 40 anuncios con más de 7 día
 
 | Destino | Quién está | Lectura (Claude) |
 |---|---|---|
-| Argentina | Muses (115, suscripción), Clave del Amor (2 anuncios), El Código Reconecta (para hombres, los vistos apagados) | Mejor hueco visto |
+| Argentina | Muses (115, suscripción), Clave del Amor (2 anuncios), Dra. Valeria Montiel (4, amor propio, USD 7,90); El Código Reconecta es para hombres. Ver `competencia-argentina.md` | Mejor hueco visto |
 | Italia | Muses (359, suscripción), Sofiadinuovoconte (16 activos, desde noviembre, landing sin ver) | Posible, segundo |
 | México | Muses (217), Reconquista Silenciosa (1488532781017754): 30 activos, todos con más de 7 días, misma promesa, hecha en Impultienda, paga en COP | Más ocupado |
 | Francia y EE. UU. | Muses y novelas tapan los resultados | Sin conclusión |
