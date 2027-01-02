@@ -5,7 +5,7 @@ Fecha: 02/01/2027. Mercados de origen: EE. UU. y Reino Unido. Destinos mirados: 
 ## Resultado
 | # | Oferta | Sale de | La llevaríamos a | Activos (con +7 días) | Competencia en destino | Estado |
 |---|---|---|---|---|---|---|
-| 1 | "Cut, Fold & Build the World": kits de papel de geografía para imprimir y armar | EE. UU., [MasterArt Digital](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=951049288098785) | Argentina | 106 (74) | AR: 6 activos, 2 vendedores. MX: 6, de 2 vendedores | **Candidata**: falta ver landing, precio y checkout |
+| 1 | "Cut, Fold & Build the World": kits de papel de geografía para imprimir y armar | EE. UU., [MasterArt Digital](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=951049288098785) | Argentina, con dudas | 106 (74) | AR: 12 activos, 2 vendedores; otros 2 pusieron muchos anuncios y hoy tienen 0 | **Candidata en observación** (ver "Landings") |
 | 2 | Habilidades para la vida, para chicos (imprimible) | EE. UU., [BrightSteps](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=564003706805297) y [Sarah Miller](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1299024056627683) | Argentina | 34 (5) y 25 (0) | Niños capaces: 208 anuncios en AR, activos y apagados | Baja: ya la empujan fuerte acá |
 | 3 | Kits para terapeutas (150+ técnicas de terapia familiar, adolescentes, aprendizaje) | EE. UU., [Therapy Toolkit](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=102506312071455) | Sin destino claro | 77, varios productos; hay uno desde el 06/10/2026 | AR: Clínica del vínculo, 19 activos | Probada, pero ya está acá |
 | 4 | "Toda la matemática en 120 mapas" | Reino Unido, [Amy Callahan](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&view_all_page_id=1385692727964971) | Sin destino claro | 634, varios productos; los 50 más nuevos son del 01 y 02/01 | La búsqueda "en 120 mapas" da 261 en AR (con ruido) | Ocupado en español |
@@ -21,6 +21,30 @@ Fecha: 02/01/2027. Mercados de origen: EE. UU. y Reino Unido. Destinos mirados: 
 - A favor: educación infantil está en la lista de nichos de Bilbao; un solo producto; pasa el filtro de 40; menos de 3 competidores vistos en destino (regla de Matías).
 - En contra: no es de 7-14 días exactos ni está solo en su país: el modelo ya viajó a Europa. Por eso **no cumple la definición estricta de pepita de oro** de Matías.
 - Interpretación: las clases en Argentina arrancan cerca de marzo, lo que puede ayudar con docentes y familias. Sin respaldo de un mentor.
+
+## Landings (links de Martín, 02/01/2027)
+| Página | Landing | Qué se vio |
+|---|---|---|
+| MasterArt Digital (EE. UU.) | https://geography.tusclasescreativas.com/ | Verificación antirobot: no se pudo ver. Falta precio. Martín dice que es casi igual a la de EducaFácil |
+| EducaFácil (Argentina y México) | https://geografia.scaleup.ing/ | TSL en español, 8 kits, +60 proyectos, para docentes de 2.º a 6.º. Una edición para 9 países, Argentina incluida. Garantía 7 días. USD 9,90 (la landing dice 10) |
+| Mundo pequeños (Argentina) | https://mundopapel.impultienda.ar/ | Verificación antirobot: no se pudo ver. Usa Impultienda |
+| BrightSteps (EE. UU.) | https://mindingart.com/products/kids-life-skills | Shopify, +50 fichas a USD 0, garantía 90 días |
+| Niños capaces (Argentina) | No tiene | Vende por WhatsApp (dato de Martín): no sirve para modelar |
+
+- Checkout de EducaFácil (checkoutbuilder.app, pago con Whop): tres extras para tildar: planeaciones y evaluaciones USD 6,99; mapa mural gigante USD 4,99; 60 retos exprés USD 2,99.
+
+- **Cómo cobra BrightSteps con el "gratis":** con un solo clic el carrito queda con 8 productos. El principal va a USD 0 y se agregan solos 7 más: uno de USD 5, cinco de USD 1,45 y "acceso de por vida" a USD 0,49. Total: USD 12,74. Interpretación: el gancho sirve; agregar cosas sin que la persona las elija puede traer reclamos y devoluciones. Mejor ofrecerlas para tildar.
+
+### Corrección sobre Argentina
+Las cifras de arriba salieron de buscar por palabra. Medido por página, en Argentina:
+| Vendedor | Activos | Con apagados | Lectura |
+|---|---|---|---|
+| Mundo pequeños | 8 (7 desde el 20 o 21/12) | 8 | Aguanta hace casi dos semanas. Ángulo para familias: "Menos pantalla, más manos creativas" |
+| EducaFácil | 4, desde el 30/12 | 4 | Nueva |
+| Consultor Digital | 0 | 90 | El último arrancó el 29/12. Mantiene 7 activos fuera de Argentina, desde el 30/12 |
+| Kit Digital Premium (1084908401377395) | 0 | 102 (puede incluir otros productos) | Probó geografía para docentes el 28/12 |
+
+Dos vendedores pusieron muchos anuncios y hoy no tienen ninguno activo acá. No se sabe si no vendieron o si les cerraron la cuenta. Antes de testear, esperar a ver si Mundo pequeños sigue.
 
 ## Detalle de la n.º 2
 - BrightSteps: "Free Today!", "I Can Do It! Life Skills". 5 anuncios con más de 7 días, los más viejos de mediados de noviembre.
@@ -46,5 +70,6 @@ Renta extra (0 a 2 resultados, casi todo de Nigeria), divorcio (1), sueño infan
 Un anuncio que parece de guía digital puede vender algo físico. **Abrir la landing antes de entusiasmarse con el número de anuncios.**
 
 ## Falta
-- Landing, precio y checkout de MasterArt Digital, EducaFácil, BrightSteps y Sarah Miller. Facebook no mostró esos anuncios sin sesión iniciada; los puede abrir Martín.
+- Ver por capturas las landings de MasterArt Digital y Mundo pequeños. Falta la de Sarah Miller.
+- Volver a medir Mundo pequeños.
 - Volver a medir Sarah Miller y BrightSteps.

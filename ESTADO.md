@@ -11,7 +11,7 @@ Actualizado: 02/01/2027 (UTC). Leer al empezar un chat nuevo y actualizar al cer
 - **Prioriza la acción (02/01/2027):** juntar unas cuantas ofertas ahora y testear lo antes posible. Volver a medir una oferta es un control en paralelo, nunca un motivo para frenar.
 
 - **Decidido por Martín (02/01/2027), orden de testeos:** 1) ebook para hombres (Duo Amora) en Argentina; 2) Fe Alves (Doce Obsessão), con avatar propio. Martín da el siguiente paso: no producir nada antes.
-- **EE. UU. y Reino Unido (02/01/2027):** mejor candidata, kits de papel para armar el mundo (MasterArt Digital), de EE. UU. a Argentina. Falta ver la landing. Ver `investigacion/panorama-eeuu-reino-unido.md`.
+- **EE. UU. y Reino Unido (02/01/2027):** mejor candidata, kits de papel para armar el mundo (MasterArt Digital), de EE. UU. a Argentina, **en observación**: dos vendedores apagaron todo acá. Ver `investigacion/panorama-eeuu-reino-unido.md`.
 - **Precios en segundo plano (02/01/2027):** no llenarlo de tickets en los cuadros. El ticket propio se define después, mirando el método del cerebro. Lo único que le importa es el precio de la oferta que estamos rebrandeando: anotarlo.
 - Al pasar ofertas: lista ordenada de mejor a peor, con el porqué y todos los links para ver.
 - **Cuadro principal: `investigacion/ranking.md`** (de mejor a peor, sale de / la llevaríamos a). Actualizarlo después de cada búsqueda.
