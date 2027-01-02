@@ -4,20 +4,20 @@ Actualizado: 02/01/2027 (UTC). Leer al empezar un chat nuevo y actualizar al cer
 
 ## Preferencias de Martín
 - Hablarle en español rioplatense (argentino, con voseo).
-- Mensajes breves y con cuadros.
+- Mensajes breves y con cuadros. Para pasar landings le gustó el cuadro "Landing / Sale de / La llevaríamos a".
 - El repo es público y no le importa: subir todo directo. Afuera quedan solo claves y datos de socios.
 - Antes de gastar plata o activar algo, pedirle el ok.
 - **Prioriza la acción (02/01/2027):** juntar unas cuantas ofertas ahora y testear lo antes posible. Volver a medir una oferta es un control en paralelo, nunca un motivo para frenar.
 
 ## Conexiones
-- Entorno: ECOM E. Hosts habilitados: `api.kie.ai`, `api.apimart.ai`, `www.youtube.com`, `caixas-acusticas.vercel.app`, `elbelenaganchillo.vercel.app`, `discipulado-uno-a-uno.netlify.app`, `www.paravoce.online`, `www.fieltroemprendedor.online` (bloquea robots igual). Martín acepta habilitar cada landing que pase: pedirlo directo.
+- Entorno: ECOM E. **Red abierta a cualquier página desde el 02/01/2027**, aprobado por Martín: no hace falta pedir permiso por landing. Algunas páginas bloquean robots igual (`www.fieltroemprendedor.online`): no saltearlo.
 - Claves probadas el 01/01/2027 (UTC), solo consultando saldo:
   - `KIE_API_KEY`: funciona, 244 créditos.
   - `APIMART_API_KEY`: reconocida, pero con saldo USD 0. Rechaza todo (error 402), incluso ver saldo y modelos, hasta cargar saldo.
 - Ver saldo de Kie sin gastar: GET `https://api.kie.ai/api/v1/chat/credit` con `Authorization: Bearer`.
 - ApiMart: base `https://api.apimart.ai/v1`, mismo tipo de autorización.
 - Segundo cerebro: carpeta `SegundoCerebro` en su PC, solo lectura. Si se corta, pedir la carpeta de nuevo.
-- Biblioteca de Anuncios: el conector de Meta (`ads_library_search`) funciona desde la nube, con la compu apagada (probado el 01/01/2027, Brasil). No devuelve el link de la landing y las landings están bloqueadas por la red.
+- Biblioteca de Anuncios: el conector de Meta (`ads_library_search`) funciona desde la nube, con la compu apagada (probado el 01/01/2027, Brasil). No devuelve el link de la landing.
 - Búsqueda nocturna: Martín la quiere; falta programarla con su ok.
 - Impultienda: falta conectarla.
 
@@ -36,7 +36,7 @@ Actualizado: 02/01/2027 (UTC). Leer al empezar un chat nuevo y actualizar al cer
    - **Huecos en países chicos (02/01/2027):** el más claro es el pack de diseños para láser (Brasil → Croacia y vecinos, o Chequia). Después, recetario de vitalidad y planos de cajas de sonido. Ver `investigacion/huecos-paises-chicos.md`.
    - Volver a medir el 09/01/2027, pasado Reyes: Brevettro, Katie McDow, Aztheca Store, Bafle Pro, Mejor Método, Mariana Duarte, Maria dos Milagres, Quadros de Retalhos, Earl.hutchins y Segredo da Sobra Lucrativa.
    - Vistas el 02/01/2027: el belén a crochet (Katie McDow) y Discipulado Uno a Uno (Saber Cristão, ocupado en inglés). Ver `investigacion/landings-crochet-y-discipulado.md`.
-   - Landings por ver: shots de vitalidad (Brasil), páginas DN de testosterona, La Biblia a crochet, Lucia Cimenes, Nerva Vita, Pilates con rosario y Clube do Idioma. Claude pasa el link de la Biblioteca y Martín trae la landing.
+   - **Landings vistas el 02/01/2027:** 11 páginas en `investigacion/landings-02-01-2027.md`. Siguen: cartas para parejas (Brasil → EE. UU.), pilates con rosario (Brasil → Italia) y ositos de recuerdo. Bajan: bolsos para EE. UU., oración, Doutor Nature, Lucia Cimenes y turco. Faltan: la Biblia a crochet y la página que vende los shots.
 3. Procesar los archivos de Podio que pase. Volver a medir Estrela Guia: faltan 40 anuncios con más de 7 días.
 4. Armar la carpeta de la oferta elegida en `Mis Ofertas`.
 5. Rehacer la oferta de un socio para otro país cuando pase el link.
