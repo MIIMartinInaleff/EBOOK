@@ -13,6 +13,15 @@ Actualizado: 02/01/2027. Este es el cuadro principal: actualizarlo después de c
 | 7 | Pilates con rosario | Brasil | Italia | 38 (2), medición anterior | Sin ver | Idea distinta, fe | Muy nueva |
 | 8 | Recetario de shots para hombres | Brasil (gratis) | Argentina | No se vio a nadie vendiéndolo con anuncios activos | Parecido: USD 9,99 | Martín ve floja a la competencia | Dos vendedores parecidos, apagados |
 
+## Links para ver (02/01/2027)
+| Oferta | Landing | Anuncios del original | Competencia |
+|---|---|---|---|
+| 1. Hombres | [Duo Amora](https://br.duoamora.com/) | [Polonia](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PL&view_all_page_id=882342864971828) | [Viktor Marin en AR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=110574228361996) |
+| 2. Fe Alves | [Doce Obsessão](https://doceobsessao.com.br/pv2/) | Falta el link de la página | Muses, sin link guardado |
+| 3. Kits de papel | Falta | [MasterArt Digital](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=951049288098785) | [EducaFácil](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=1565214226672784), [Mundo pequeños](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&view_all_page_id=1527276250469328) |
+| 4. Cartas para parejas | [O Jogo do Desejo](https://jogo-do-desejo.lovable.app/) | [Brasil](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1576803442176231) | Sin link guardado |
+| 5. Fieltro | [Mejor Método](https://www.paravoce.online/sensoriales) | [México](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=412105735329286) | Sin link guardado |
+
 ## Detalle de la n.º 1: Duo Amora
 - "Desperte o Desejo Dela" / "Despierta su deseo". Ebook para hombres cuya mujer dejó de desearlos. Página de venta larga, sin video ni quiz, garantía de 90 días y un bono. Italia y Alemania: 14,99 €.
 - Origen: Namiętna Bliskość (882342864971828, Polonia): 97 activos. Los 50 más nuevos arrancaron desde el 26/12; quedan 47 más viejos, los vistos desde fines de noviembre.
